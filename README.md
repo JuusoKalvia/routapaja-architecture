@@ -1,4 +1,4 @@
-# JK Systems – Autonomous Multi-Agent Architecture
+# Routapaja – Autonomous Multi-Agent Architecture
 
 ![Status](https://img.shields.io/badge/Status-In%20Development-orange)
 ![Architecture](https://img.shields.io/badge/Architecture-Multi--Agent-blue)
@@ -9,7 +9,7 @@
 
 ## Project Overview
 
-JK Systems is an independent research and development project
+Routapaja is an independent research and development project
 focused on designing a modular multi-agent architecture for
 autonomous business operations, intelligent automation,
 software development and continuous improvement.
@@ -30,7 +30,7 @@ traditional software automation, business management,
 financial governance, risk assessment and hybrid computing
 infrastructure.
 
-JK Systems is the current working name of the project.
+Routapaja is the current working name of the project.
 The project is not presented as an established or
 registered company.
 
@@ -696,7 +696,7 @@ remain under human control.
 
 ## Current Development Status
 
-JK Systems is an active independent research and
+Routapaja is an active independent research and
 development project.
 
 The organizational structure, agent responsibilities,
@@ -818,7 +818,7 @@ commercially sensitive implementation details.
 
 **Author:** Juuso Kälviä
 
-**Project:** JK Systems
+**Project:** Routapaja
 
 **Project type:** Independent Research & Development
 
