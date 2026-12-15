@@ -1,2 +1,828 @@
-# jk-systems-architecture
-Modular multi-agent AI architecture for autonomous business operations, intelligent automation, resource optimization and AI governance.
+# JK Systems – Autonomous Multi-Agent Architecture
+
+![Status](https://img.shields.io/badge/Status-In%20Development-orange)
+![Architecture](https://img.shields.io/badge/Architecture-Multi--Agent-blue)
+![Infrastructure](https://img.shields.io/badge/Infrastructure-Hybrid-blue)
+![Governance](https://img.shields.io/badge/Governance-Human%20Oversight-green)
+![Development](https://img.shields.io/badge/Development-AI%20Assisted-purple)
+![Focus](https://img.shields.io/badge/Focus-Autonomous%20Systems-lightgrey)
+
+## Project Overview
+
+JK Systems is an independent research and development project
+focused on designing a modular multi-agent architecture for
+autonomous business operations, intelligent automation,
+software development and continuous improvement.
+
+The project explores how artificial intelligence can be
+integrated into an organizational structure in which
+specialized agents cooperate, evaluate opportunities,
+develop solutions and execute authorized tasks under
+defined operational and financial constraints.
+
+Rather than developing individual AI tools for isolated
+tasks, the objective is to establish a coordinated system
+capable of managing increasingly complex workflows with
+limited manual intervention.
+
+The architecture combines artificial intelligence,
+traditional software automation, business management,
+financial governance, risk assessment and hybrid computing
+infrastructure.
+
+JK Systems is the current working name of the project.
+The project is not presented as an established or
+registered company.
+
+## Project Vision
+
+The long-term vision is to develop an organizational
+architecture in which artificial intelligence can
+independently perform a substantial portion of routine
+business development and operational activities.
+
+The human owner defines strategic objectives, operational
+boundaries and acceptable levels of risk, while specialized
+AI roles are responsible for researching, planning,
+evaluating and executing authorized activities.
+
+The objective is not unrestricted AI autonomy.
+
+Instead, the project focuses on controlled autonomy:
+delegating activities where automation creates measurable
+value while retaining human authority over consequential
+decisions.
+
+The architecture is intended to remain applicable across
+different industries, technologies and business models
+rather than being limited to a specific AI product.
+
+## Project Objectives
+
+- Design a modular multi-agent organizational architecture
+- Establish clearly defined responsibilities and permissions
+- Enable cooperation between specialized AI roles
+- Reduce repetitive human coordination requirements
+- Support independent execution of authorized tasks
+- Maintain human authority over consequential decisions
+- Establish financial and operational safeguards
+- Integrate risk assessment into decision-making processes
+- Optimize computational resource utilization
+- Support local and cloud-based AI models
+- Reduce dependency on individual technology providers
+- Enable continuous performance evaluation
+- Develop reusable automation components
+- Evaluate practical commercial applications
+- Establish a scalable foundation for future development
+
+## System Architecture
+
+```mermaid
+flowchart TD
+    A[Human Owner] --> B[Strategic Objectives and Governance]
+    B --> C[Agent Coordination Layer]
+
+    C --> D[Opportunity Research]
+    C --> E[Technical Strategy]
+    C --> F[Commercial Strategy]
+    C --> G[Operational Management]
+    C --> H[Financial Management]
+
+    D --> I[Opportunity Evaluation]
+    E --> I
+    F --> I
+    G --> I
+    H --> I
+
+    I --> J[Risk and Feasibility Assessment]
+    J --> K{Authorization Required?}
+
+    K -->|Yes| L[Human Approval]
+    K -->|No| M[Authorized Execution]
+
+    L -->|Approved| M
+    L -->|Rejected| N[Revise or Cancel]
+
+    M --> O[Development and Implementation]
+    O --> P[Quality Assurance]
+    P --> Q[Operational Results]
+    Q --> R[Performance Monitoring]
+    R --> S[Continuous Improvement]
+
+    S -.-> C
+    R --> A
+```
+
+*Conceptual target architecture. The project is currently
+under development, and the diagram represents the intended
+organizational structure rather than a fully deployed
+production system.*
+
+## Specialized Agent Architecture
+
+The architecture applies organizational separation of
+responsibilities to AI-assisted operations.
+
+Specialized roles are designed to provide different
+technical, commercial, operational and financial
+perspectives during planning and execution.
+
+| Agent Role | Primary Responsibility |
+|---|---|
+| CTO | Technical strategy, system architecture and technology selection |
+| CMO | Marketing strategy, market positioning and commercial development |
+| COO | Operational coordination, workflow management and execution planning |
+| CFO | Financial evaluation, budgeting and resource allocation |
+| Opportunity Agent | Identification and preliminary evaluation of commercial opportunities |
+| Growth Agent | Customer acquisition, distribution channels and growth opportunities |
+| Builder Agent | Technical development, implementation and testing |
+| Red Team | Critical evaluation, risk identification and challenge of proposed solutions |
+
+The role structure is designed to reduce dependence on
+a single general-purpose AI agent responsible for every
+aspect of a complex workflow.
+
+Specialization provides a foundation for clearer
+responsibilities, structured evaluation and independent
+critical review.
+
+Additional roles may be introduced when operational
+requirements justify their existence.
+
+The architecture does not require every role to operate
+as a continuously running independent AI process.
+
+Roles may be executed through coordinated workflows,
+scheduled tasks or separate agent processes depending
+on their responsibilities and technical requirements.
+
+## Agent Coordination & Execution
+
+The system is designed around structured task delegation
+and cooperation between specialized AI roles.
+
+A typical conceptual workflow consists of:
+
+1. Identification of an opportunity or operational requirement
+2. Assignment of research and evaluation tasks
+3. Technical assessment
+4. Commercial assessment
+5. Financial evaluation
+6. Risk and feasibility review
+7. Authorization assessment
+8. Execution of approved or pre-authorized activities
+9. Quality assurance
+10. Performance monitoring
+11. Documentation and reporting
+12. Continuous improvement
+
+The execution model is intended to support multiple
+operational approaches:
+
+- Scheduled execution
+- Event-driven execution
+- Task-based execution
+- Human-initiated workflows
+- Recurring research and monitoring
+- Parallel execution where appropriate
+
+Continuous AI activity is not considered necessary when
+business requirements can be addressed through periodic
+or event-driven workflows.
+
+This approach aims to reduce unnecessary computational
+costs while maintaining operational effectiveness.
+
+## Human Governance & Decision Authority
+
+Human oversight is a central architectural requirement.
+
+The project distinguishes between routine operational
+activities that may be performed independently and
+consequential decisions requiring explicit human
+authorization.
+
+The objective is to establish meaningful operational
+autonomy without transferring unrestricted authority
+to artificial intelligence.
+
+### Autonomous Activities
+
+Within established permissions, agents may be authorized to:
+
+- Conduct research
+- Analyze information
+- Identify development opportunities
+- Evaluate commercial opportunities
+- Generate recommendations
+- Develop and test software
+- Prepare documentation
+- Evaluate existing processes
+- Identify technical problems
+- Perform authorized non-financial corrective actions
+- Prepare operational reports
+- Improve existing workflows within defined boundaries
+
+### Human Authorization
+
+Human approval is required for significant decisions
+involving financial commitments, material risks,
+strategic changes or activities outside established
+agent permissions.
+
+Examples include:
+
+- Financial transactions
+- Purchases and investments
+- Significant contractual commitments
+- Material changes to commercial strategy
+- Expansion of agent permissions
+- Acceptance of significant operational risks
+- Activities with potentially substantial legal consequences
+
+The architecture aims to minimize unnecessary human
+intervention while maintaining effective control over
+consequential activities.
+
+## Authorization Architecture
+
+```mermaid
+flowchart TD
+    A[Proposed Agent Action] --> B[Permission and Risk Assessment]
+    B --> C{Within Defined Authority?}
+
+    C -->|No| D[Human Review]
+    C -->|Yes| E{Financial or Significant Risk?}
+
+    E -->|Yes| D
+    E -->|No| F[Authorized Execution]
+
+    D -->|Approved| F
+    D -->|Rejected| G[Cancel or Revise]
+
+    F --> H[Result Evaluation]
+    H --> I[Documentation and Reporting]
+    I --> J[Continuous Improvement]
+```
+
+*Conceptual authorization framework. Technical enforcement
+mechanisms remain part of ongoing development.*
+
+## Risk Management & Red Team
+
+The architecture includes a dedicated critical evaluation
+function intended to challenge assumptions and identify
+potential problems before implementation.
+
+The Red Team function focuses on:
+
+- Technical feasibility
+- Commercial feasibility
+- Financial exposure
+- Security considerations
+- Operational risks
+- Unverified assumptions
+- Potential failure scenarios
+- Dependencies and implementation limitations
+- Regulatory and compliance considerations
+- Quality and reliability
+- Unintended consequences
+
+The purpose of this function is to provide structured
+critical evaluation rather than simply support proposals
+generated by other agents.
+
+Risk assessment is intended to be a recurring operational
+function rather than a one-time development activity.
+
+Independent critical evaluation is particularly important
+in AI-assisted environments where generated recommendations
+may contain errors, unsupported assumptions or excessive
+confidence.
+
+## Financial Governance
+
+The financial architecture is based on controlled expenditure,
+resource efficiency and explicit authorization.
+
+The project investigates how AI systems can support
+commercial activities without being granted unrestricted
+authority over financial resources.
+
+Key principles include:
+
+- No unrestricted financial authority
+- Human approval of financial commitments
+- Evaluation of costs before implementation
+- Preference for cost-efficient solutions
+- Monitoring of resource consumption
+- Evaluation of commercial viability
+- Separation of revenue, profit and available cash flow
+- Evidence-based investment decisions
+- Gradual scaling based on demonstrated results
+- Prioritization of sustainable operational performance
+
+Growth and infrastructure expansion are not treated
+as objectives in themselves.
+
+Additional investments should be justified through
+demonstrated operational requirements, commercial
+performance or measurable improvements.
+
+The financial management function supports decision-making
+rather than independently controlling funds.
+
+Detailed financial thresholds, commercial strategies
+and investment criteria are excluded from this public
+case study.
+
+## Hybrid Computing Infrastructure
+
+The infrastructure is designed to utilize existing local
+computing resources alongside external AI services.
+
+Different workloads require different levels of
+computational capacity, availability, model capability
+and operational reliability.
+
+The planned architecture separates lightweight coordination
+tasks from more demanding computational workloads.
+
+```mermaid
+flowchart TD
+    A[Task Coordination Layer] --> B[Workload Assessment]
+
+    B -->|Lightweight Tasks| C[Low-Power Coordination Node]
+    B -->|Local AI Processing| D[High-Performance Compute Node]
+    B -->|External AI Required| E[Cloud AI Services]
+
+    C --> F[Shared Project State]
+    D --> F
+    E --> F
+
+    F --> G[Documentation and Results]
+    G --> H[Performance Monitoring]
+    H --> A
+```
+
+*Planned hybrid infrastructure. Individual components,
+workload allocation mechanisms and integration remain
+subject to implementation and testing.*
+
+### Coordination Layer
+
+A lightweight computing environment is intended to
+support recurring coordination and administrative
+activities.
+
+Potential responsibilities include:
+
+- Scheduling
+- Task coordination
+- Workflow management
+- Project state management
+- Operational logging
+- Documentation
+- Backup coordination
+- Lightweight automation
+- Monitoring of computational resources
+
+The coordination environment is intended to remain
+available without requiring high-performance computing
+resources for routine activities.
+
+### Computational Layer
+
+More demanding workloads may be assigned to a dedicated
+high-performance computing environment.
+
+Potential workloads include:
+
+- Local language model inference
+- AI-assisted software development
+- Large-scale data processing
+- Computationally intensive analysis
+- Model testing and evaluation
+- Automated development workflows
+- Performance benchmarking
+
+The objective is to utilize existing computing resources
+efficiently before investing in additional infrastructure.
+
+### Cloud AI Services
+
+External AI services may be used when local models
+or computing resources are unsuitable for a particular
+task.
+
+Model selection is intended to consider:
+
+- Task complexity
+- Output quality
+- Cost
+- Availability
+- Data sensitivity
+- Resource requirements
+- Provider limitations
+- Required functionality
+
+Cloud and local AI solutions are treated as complementary
+resources rather than mutually exclusive alternatives.
+
+## Dynamic Resource Management
+
+An additional research objective is the development
+of context-aware computational resource allocation.
+
+The planned infrastructure supports multiple operational
+modes to adapt system activity according to available
+computing resources.
+
+| Mode | Intended Behavior |
+|---|---|
+| Full | Maximum available computational capacity for demanding workloads |
+| Background | Lightweight execution while preserving system responsiveness |
+| Resource-Constrained | Computationally intensive tasks paused or deferred when resources are required elsewhere |
+
+This design is intended to enable productive use of
+existing computing resources without requiring dedicated
+server infrastructure during the initial development phase.
+
+The architecture aims to separate operational requirements
+from the assumption that AI systems must continuously
+consume computational resources.
+
+Tasks should be executed when their results are needed,
+using resources appropriate to their complexity.
+
+## Platform Independence
+
+The project aims to minimize unnecessary dependence
+on individual AI providers.
+
+Where practical, agent responsibilities, workflow
+definitions, project state and evaluation criteria
+are designed independently of a specific language model.
+
+This creates a foundation for future implementation
+and evaluation across:
+
+- OpenAI / ChatGPT
+- Anthropic / Claude
+- Google / Gemini
+- Locally hosted language models
+- Other suitable AI platforms
+
+Provider selection should be based on demonstrated
+performance, reliability, functionality and cost
+rather than permanent commitment to a specific
+technology provider.
+
+The architecture aims to make individual models
+replaceable without requiring a complete redesign
+of the organizational structure.
+
+Cross-platform compatibility and comparative model
+performance remain areas of planned evaluation.
+
+## Project State & Operational Continuity
+
+A practical challenge in AI-assisted systems is
+maintaining continuity across separate executions,
+sessions and development activities.
+
+The architecture therefore includes planned mechanisms
+for maintaining structured project state independently
+of individual AI conversations.
+
+Relevant components include:
+
+- Persistent task definitions
+- Structured project documentation
+- Operational logs
+- Decision records
+- Task status tracking
+- Version control
+- Shared workflow definitions
+- Backup and recovery procedures
+
+The objective is to prevent operational knowledge
+from becoming dependent on a single conversation,
+agent session or AI provider.
+
+Persistent project state is intended to support
+long-term maintainability, reproducibility and
+controlled continuation of interrupted workflows.
+
+## Technologies & Development Tools
+
+Technologies and platforms used or considered
+within the project include:
+
+- Python
+- SQLite
+- Git and version control
+- AI-assisted software development
+- Large language models
+- Ollama
+- Local AI inference
+- Cloud-based AI services
+- Windows Task Scheduler
+- Structured workflow orchestration
+- Local computing infrastructure
+- Automated reporting
+- Project documentation and state management
+
+The technology stack is intentionally modular.
+
+Individual components may be replaced when alternative
+technologies become more suitable for operational
+requirements.
+
+The listed technologies represent the development
+environment and planned infrastructure rather than
+a claim that every component is fully integrated.
+
+## Continuous Improvement Architecture
+
+The system is designed around feedback-driven
+development.
+
+Operational observations, customer feedback,
+technical problems and performance results should
+contribute to improvements in the underlying
+processes and systems.
+
+For example, repeated customer support requests
+relating to the same issue may indicate a broader
+problem with documentation, usability or product
+design.
+
+Rather than repeatedly addressing individual
+symptoms, the architecture aims to identify
+underlying causes and support corrective development.
+
+```mermaid
+flowchart TD
+    A[Operational Activity] --> B[Results and Feedback]
+    B --> C[Performance Evaluation]
+    C --> D[Root Cause Analysis]
+    D --> E[Development Proposal]
+    E --> F[Risk and Authorization Review]
+    F --> G[Approved Improvements]
+    G --> A
+```
+
+This principle connects operational execution,
+customer support, quality assurance and product
+development into a recurring improvement process.
+
+## Commercial Application Research
+
+The project investigates practical applications
+of AI-assisted automation across different business
+environments.
+
+Research areas include:
+
+- Digital products
+- Business process automation
+- AI-assisted software development
+- Automated research and reporting
+- Self-service digital solutions
+- Data-driven commercial research
+- Marketing automation
+- Customer support workflows
+- Scalable online services
+- Operational process optimization
+
+Potential commercial applications are evaluated
+according to:
+
+- Market demand
+- Technical feasibility
+- Commercial viability
+- Resource requirements
+- Operational complexity
+- Scalability
+- Maintenance requirements
+- Financial exposure
+- Regulatory considerations
+- Long-term sustainability
+
+The project is intentionally not limited to a
+single product category or technology.
+
+The broader objective is to develop reusable
+organizational and technical capabilities that
+can support different future applications.
+
+Specific product concepts, commercial plans and
+proprietary opportunity research are excluded
+from this public case study.
+
+## Security & Operational Reliability
+
+Security and reliability are treated as architectural
+requirements rather than additional features.
+
+The intended governance framework incorporates:
+
+- Clearly defined agent permissions
+- Restricted financial authority
+- Human review of consequential decisions
+- Separation of responsibilities
+- Controlled access to operational resources
+- Documentation of significant decisions
+- Version control
+- Backup and recovery mechanisms
+- Critical evaluation of proposed actions
+- Monitoring of operational results
+
+Future development includes technical enforcement
+of permission boundaries, stronger isolation between
+operational components and systematic evaluation
+of potential failure scenarios.
+
+These mechanisms are development objectives and
+should not be interpreted as independently verified
+production-level security controls.
+
+## Design Principles
+
+- Business value before technical complexity
+- Controlled autonomy instead of unrestricted autonomy
+- Human authority over consequential decisions
+- Separation of organizational responsibilities
+- Modular and replaceable technical components
+- Provider-independent workflow design
+- Resource-efficient execution
+- Financial sustainability
+- Evidence-based decision-making
+- Independent critical evaluation
+- Continuous improvement
+- Maintainability and operational continuity
+- Scalable infrastructure
+- Practical commercial applicability
+
+## My Role
+
+I am responsible for the overall design and
+development of the project, including:
+
+- Defining strategic objectives
+- Designing the multi-agent organizational structure
+- Establishing agent responsibilities
+- Defining operational boundaries
+- Designing human authorization requirements
+- Establishing financial governance principles
+- Planning risk management processes
+- Designing hybrid computing infrastructure
+- Defining computational resource management requirements
+- Evaluating technologies and AI platforms
+- Developing workflow specifications
+- Planning software automation components
+- Establishing project continuity requirements
+- Designing continuous improvement processes
+- Maintaining project documentation
+- Evaluating practical commercial opportunities
+
+AI-assisted development is used throughout the
+project as a tool for research, design, evaluation
+and implementation.
+
+Final strategic decisions and project ownership
+remain under human control.
+
+## Current Development Status
+
+JK Systems is an active independent research and
+development project.
+
+The organizational structure, agent responsibilities,
+governance principles, financial boundaries and
+infrastructure requirements have been defined.
+
+The project is progressing toward increasingly
+integrated technical implementation and operational
+testing.
+
+The intended architecture should not be interpreted
+as a fully autonomous production-ready business
+system.
+
+Long-term autonomous execution, commercial performance,
+technical reliability, security enforcement and
+financial sustainability remain subject to implementation,
+testing and evaluation.
+
+## Development Roadmap
+
+### Established Design
+
+- [x] Strategic project objectives
+- [x] Multi-agent organizational structure
+- [x] Specialized agent role definitions
+- [x] Agent responsibility boundaries
+- [x] Human authorization principles
+- [x] Financial governance framework
+- [x] Red Team and risk management concept
+- [x] Hybrid infrastructure design
+- [x] Computational resource management requirements
+- [x] Platform independence principles
+- [x] Project continuity requirements
+- [x] Continuous improvement framework
+- [x] Commercial evaluation principles
+
+### Ongoing Development
+
+- [ ] Technical agent orchestration implementation
+- [ ] Integration of local and cloud-based AI workflows
+- [ ] Automated task coordination
+- [ ] Persistent project state management
+- [ ] Operational logging and reporting
+- [ ] Dynamic resource allocation mechanisms
+- [ ] Agent communication workflows
+- [ ] Technical enforcement of authorization boundaries
+- [ ] Workflow testing and evaluation
+- [ ] Initial commercial application development
+
+### Future Development
+
+- [ ] Cross-platform AI model evaluation
+- [ ] Automated performance benchmarking
+- [ ] Expanded local AI model integration
+- [ ] Agent reliability and failure recovery testing
+- [ ] Advanced resource optimization
+- [ ] Expanded security and access control mechanisms
+- [ ] Long-term operational evaluation
+- [ ] Commercial performance validation
+- [ ] Scalability testing
+- [ ] Production-ready deployment
+
+## Confidentiality & Public Documentation
+
+This repository is a public architecture and
+project case study.
+
+The following materials are intentionally excluded:
+
+- Proprietary source code
+- Complete agent system instructions
+- Detailed commercial strategies
+- Individual product concepts
+- Financial thresholds
+- Authentication credentials
+- Internal project data
+- Detailed infrastructure configurations
+- Private operational documentation
+- Proprietary implementation mechanisms
+
+Published architecture diagrams represent general
+design principles and intended system behavior.
+
+The objective of this repository is to demonstrate
+architectural thinking, AI governance, business
+understanding and system design without disclosing
+commercially sensitive implementation details.
+
+## Competencies Demonstrated
+
+- Multi-agent architecture design
+- AI workflow orchestration
+- Controlled autonomous systems
+- AI governance and human oversight
+- Risk management
+- Authorization architecture
+- Business process automation
+- Financial governance
+- Hybrid infrastructure planning
+- Computational resource optimization
+- Local and cloud AI architecture
+- Platform independence
+- Requirements engineering
+- Strategic business development
+- AI-assisted software development
+- Persistent project state design
+- Modular system architecture
+- Continuous improvement
+- Resource-efficient technology planning
+- Security-conscious system design
+
+## Related Projects
+
+- [AI-Powered Business Intelligence & Research System](https://github.com/JuusoKalvia/ai-business-intelligence)
+- [Automated Business Data Collection & Intelligent Lead Generation](https://github.com/JuusoKalvia/automated-business-data-collection)
+
+---
+
+**Author:** Juuso Kälviä
+
+**Project:** JK Systems
+
+**Project type:** Independent Research & Development
+
+**Status:** Active Development
+
+**Focus:** Autonomous Systems, Artificial Intelligence, Automation,
+System Architecture & Digital Business Development
