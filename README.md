@@ -778,18 +778,43 @@ testing and evaluation.
 - [x] Repeated error detection
 - [x] End-to-end autonomous software development trial
 - [x] Initial manual browser rendering verification
+- [x] Restricted browser-based runtime testing
+- [x] Automated runtime calculation and input validation
+- [x] Temporary browser profile isolation
+- [x] Network restrictions during software runtime testing
+- [x] Browser process and memory limit enforcement in synthetic tests
+- [x] Automated runtime error detection and correction
+- [x] Persistent browser screenshots and validation reports
+- [x] Browser process failure recovery
+- [x] Browser execution timeout handling
+- [x] Browser process and temporary profile cleanup
+- [x] Browser test interruption and resumption
+- [x] Fail-closed isolation checks in restricted browser testing
+- [x] Duplicate reporting and correction task prevention
+- [x] Controlled access to approved public web sources
+- [x] Keyword-based GitHub repository search
+- [x] Network destination validation and redirect restrictions
+- [x] Persistent research source and observation storage
+- [x] Research result caching and request quotas
+- [x] Duplicate research request prevention
+- [x] Structured extraction of approved web data
+- [x] Initial filtering of untrusted website instructions
+- [x] Automated transfer of research findings between agents
+- [x] End-to-end commercial research trial using a local AI model
 
 ### Ongoing Development
 
 - [ ] Expanded file system security validation
 - [ ] General-purpose secure agent tool integration
-- [ ] Isolated software runtime environment
-- [ ] Controlled program execution
-- [ ] Automated browser and user interface testing
+- [ ] General-purpose isolated software runtime environment
+- [ ] General-purpose controlled program execution
+- [ ] Expanded automated browser and user interface testing
 - [ ] General-purpose automated product testing
+- [ ] Expanded automated web research workflows
+- [ ] Expanded research source coverage and search capabilities
+- [ ] Enhanced protection against external prompt injection
 - [ ] AI-driven strategic task planning
 - [ ] Data-driven commercial opportunity evaluation
-- [ ] Automated research workflows
 - [ ] Integration of local and cloud-based AI workflows
 - [ ] Dynamic computational resource allocation
 - [ ] Automated operational reporting
@@ -808,6 +833,7 @@ testing and evaluation.
 - [ ] Automated cross-device backups and recovery
 - [ ] Cross-device workload distribution and failover
 - [ ] Expanded security and access control mechanisms
+- [ ] Dedicated business account and communication integration
 - [ ] Multi-channel commercial distribution
 - [ ] Initial commercial pilot launch
 - [ ] Commercial performance validation
@@ -817,18 +843,19 @@ testing and evaluation.
 
 ### Validation Status
 
-The current infrastructure has passed 44 automated
-Python tests, with one additional test skipped due to
-operating system restrictions.
+The current infrastructure has passed 69 automated Python tests,
+with one additional test skipped due to operating system
+restrictions and no failed tests.
+
+The Python test suite includes 14 automated web research tests.
 
 Eleven JavaScript checks also passed for an earlier
 software prototype.
 
-Validated capabilities include task orchestration,
-dependency management, failure recovery, bounded
-autonomous coordination, controlled file operations,
-multi-file artifact generation and automated correction
-workflows.
+Validated capabilities include task orchestration, dependency
+management, failure recovery, bounded autonomous coordination,
+controlled file operations, multi-file artifact generation,
+automated correction workflows and restricted web research.
 
 Two controlled autonomous software development trials
 successfully demonstrated multi-file software creation,
@@ -838,15 +865,46 @@ revalidation using a local AI model.
 Both trials successfully corrected an intentionally
 introduced calculation error within one correction cycle.
 
-A generated software prototype was also manually opened
-and visually inspected in a desktop browser.
+Restricted runtime testing was subsequently validated
+in a real desktop Chrome environment.
 
-Source code restoration was previously verified, with
-all 24 tests available at that development stage passing
-in the restored environment.
+The original software prototype passed all 14 browser-based
+test cases. An intentionally defective version failed three
+test cases. A local AI agent corrected the defect within
+one correction cycle, after which all 14 test cases passed.
 
-General-purpose isolated runtime execution and automated
-browser testing remain under development.
+The original and autonomously corrected versions produced
+byte-identical browser screenshots.
+
+Six dedicated browser reliability tests and two additional
+timeout repetition tests passed successfully.
+
+These tests covered browser termination, timeout handling,
+interruption and resumption, process and memory restrictions,
+temporary profile cleanup, duplicate result prevention
+and continuation of independent tasks.
+
+Resource limits were validated using reduced synthetic
+workloads rather than maximum-capacity stress testing.
+
+A controlled commercial research trial successfully
+demonstrated public web data retrieval, persistent source
+storage and transfer of research findings between marketing
+and financial evaluation agents using a local AI model.
+
+Web research currently supports keyword-based GitHub
+repository searches and access to explicitly approved
+public web sources. General-purpose web browsing and
+unrestricted internet access are not enabled.
+
+Source code restoration was previously verified, with all
+24 tests available at that development stage passing in
+the restored environment.
+
+The current browser runtime implementation is restricted
+to reviewed software templates and permitted modifications.
+It does not provide virtual-machine-level isolation and
+must not be used to execute arbitrary untrusted code.
 
 Continuous autonomous production operation remains
 disabled pending further development and validation.
