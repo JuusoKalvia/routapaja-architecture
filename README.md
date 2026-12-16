@@ -726,6 +726,7 @@ testing and evaluation.
 - [x] Agent responsibility boundaries
 - [x] Human authorization principles
 - [x] Financial governance framework
+- [x] Revenue-based cost allocation principles
 - [x] Red Team and risk management concept
 - [x] Hybrid infrastructure design
 - [x] Computational resource management requirements
@@ -733,6 +734,7 @@ testing and evaluation.
 - [x] Project continuity requirements
 - [x] Continuous improvement framework
 - [x] Commercial evaluation principles
+- [x] Initial commercial pilot strategy
 
 ### Implemented and Validated
 
@@ -760,14 +762,31 @@ testing and evaluation.
 - [x] Operational development logging
 - [x] Automated regression testing
 - [x] End-to-end testing with a local AI model
+- [x] Controlled agent file system access
+- [x] Task-specific file permissions
+- [x] Project-scoped file access boundaries
+- [x] Atomic file storage and integrity verification
+- [x] Persistent digital artifact creation
+- [x] Autonomous multi-file software generation
+- [x] Artifact sharing through task dependencies
+- [x] Restricted Hermes file workflow integration
+- [x] Automated static product validation
+- [x] Persistent automated test reports
+- [x] Automated error feedback between agents
+- [x] Autonomous software correction and revalidation
+- [x] Bounded automatic correction cycles
+- [x] Repeated error detection
+- [x] End-to-end autonomous software development trial
+- [x] Initial manual browser rendering verification
 
 ### Ongoing Development
 
-- [ ] Controlled agent file system access
-- [ ] Autonomous digital artifact creation
-- [ ] Secure agent tool integration
+- [ ] Expanded file system security validation
+- [ ] General-purpose secure agent tool integration
+- [ ] Isolated software runtime environment
 - [ ] Controlled program execution
-- [ ] Automated product testing and quality assurance
+- [ ] Automated browser and user interface testing
+- [ ] General-purpose automated product testing
 - [ ] AI-driven strategic task planning
 - [ ] Data-driven commercial opportunity evaluation
 - [ ] Automated research workflows
@@ -776,6 +795,7 @@ testing and evaluation.
 - [ ] Automated operational reporting
 - [ ] Expanded technical enforcement of authorization boundaries
 - [ ] Initial commercial application development
+- [ ] Preparation of the initial commercial product portfolio
 
 ### Future Development
 
@@ -788,6 +808,8 @@ testing and evaluation.
 - [ ] Automated cross-device backups and recovery
 - [ ] Cross-device workload distribution and failover
 - [ ] Expanded security and access control mechanisms
+- [ ] Multi-channel commercial distribution
+- [ ] Initial commercial pilot launch
 - [ ] Commercial performance validation
 - [ ] Scalability testing
 - [ ] Continuous autonomous production operation
@@ -795,16 +817,36 @@ testing and evaluation.
 
 ### Validation Status
 
-The current infrastructure has passed 24 automated tests,
-including task orchestration, dependency management,
-failure recovery and bounded autonomous coordination.
+The current infrastructure has passed 44 automated
+Python tests, with one additional test skipped due to
+operating system restrictions.
 
-A controlled end-to-end trial using a local AI model
-successfully completed three automatically coordinated
-tasks across two independent projects.
+Eleven JavaScript checks also passed for an earlier
+software prototype.
 
-Source code restoration has also been verified, with all
-24 automated tests passing in the restored environment.
+Validated capabilities include task orchestration,
+dependency management, failure recovery, bounded
+autonomous coordination, controlled file operations,
+multi-file artifact generation and automated correction
+workflows.
+
+Two controlled autonomous software development trials
+successfully demonstrated multi-file software creation,
+static error detection, autonomous correction and
+revalidation using a local AI model.
+
+Both trials successfully corrected an intentionally
+introduced calculation error within one correction cycle.
+
+A generated software prototype was also manually opened
+and visually inspected in a desktop browser.
+
+Source code restoration was previously verified, with
+all 24 tests available at that development stage passing
+in the restored environment.
+
+General-purpose isolated runtime execution and automated
+browser testing remain under development.
 
 Continuous autonomous production operation remains
 disabled pending further development and validation.
