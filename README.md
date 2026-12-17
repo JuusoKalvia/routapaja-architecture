@@ -793,14 +793,31 @@ testing and evaluation.
 - [x] Duplicate reporting and correction task prevention
 - [x] Controlled access to approved public web sources
 - [x] Keyword-based GitHub repository search
+- [x] Keyword-based Crossref publication search
+- [x] Modular integration of approved research providers
 - [x] Network destination validation and redirect restrictions
 - [x] Persistent research source and observation storage
 - [x] Research result caching and request quotas
 - [x] Duplicate research request prevention
 - [x] Structured extraction of approved web data
 - [x] Initial filtering of untrusted website instructions
+- [x] Research evidence and source reference validation
+- [x] Classification of commercial evidence and unverified assumptions
 - [x] Automated transfer of research findings between agents
 - [x] End-to-end commercial research trial using a local AI model
+- [x] Local AI-driven CEO planning in a restricted environment
+- [x] Structured CEO task proposals and programmatic validation
+- [x] AI-driven agent selection and task prioritization
+- [x] AI-driven delegation of research and artifact creation
+- [x] Persistent CEO decision and planning history
+- [x] Planning round and model invocation limits
+- [x] Context optimization for local model decision-making
+- [x] Programmatic feedback for rejected task proposals
+- [x] Bounded automatic task retries validated with synthetic responses
+- [x] Automatic artifact structure validation
+- [x] Independent project continuation following a failed research task
+- [x] AI-driven follow-up delegation based on artifact validation results
+- [x] Initial AI-coordinated autonomous digital artifact creation
 
 ### Ongoing Development
 
@@ -813,7 +830,12 @@ testing and evaluation.
 - [ ] Expanded automated web research workflows
 - [ ] Expanded research source coverage and search capabilities
 - [ ] Enhanced protection against external prompt injection
-- [ ] AI-driven strategic task planning
+- [ ] Improved AI-driven strategic decision reliability
+- [ ] Improved autonomous recovery from failed model tasks
+- [ ] Improved commercial reasoning and evidence interpretation
+- [ ] Validation of automatic retries with live AI models
+- [ ] Improved owner approval request accuracy
+- [ ] Autonomous multi-project portfolio management
 - [ ] Data-driven commercial opportunity evaluation
 - [ ] Integration of local and cloud-based AI workflows
 - [ ] Dynamic computational resource allocation
@@ -843,11 +865,12 @@ testing and evaluation.
 
 ### Validation Status
 
-The current infrastructure has passed 69 automated Python tests,
+The current infrastructure has passed 101 automated Python tests,
 with one additional test skipped due to operating system
 restrictions and no failed tests.
 
-The Python test suite includes 14 automated web research tests.
+The Python test suite includes 25 CEO coordination tests
+and 21 web research tests.
 
 Eleven JavaScript checks also passed for an earlier
 software prototype.
@@ -856,6 +879,8 @@ Validated capabilities include task orchestration, dependency
 management, failure recovery, bounded autonomous coordination,
 controlled file operations, multi-file artifact generation,
 automated correction workflows and restricted web research.
+
+#### Autonomous Software Development
 
 Two controlled autonomous software development trials
 successfully demonstrated multi-file software creation,
@@ -887,15 +912,85 @@ and continuation of independent tasks.
 Resource limits were validated using reduced synthetic
 workloads rather than maximum-capacity stress testing.
 
-A controlled commercial research trial successfully
+#### Automated Research
+
+Controlled commercial research trials successfully
 demonstrated public web data retrieval, persistent source
-storage and transfer of research findings between marketing
-and financial evaluation agents using a local AI model.
+storage and transfer of research findings between agents
+using a local AI model.
 
 Web research currently supports keyword-based GitHub
-repository searches and access to explicitly approved
-public web sources. General-purpose web browsing and
-unrestricted internet access are not enabled.
+repository searches, Crossref publication searches and
+access to explicitly approved public web sources.
+
+Research findings are classified to distinguish verified
+observations, observed prices, indirect demand signals,
+verified sales figures, model estimates and unverified
+assumptions.
+
+Source references are checked during research processing
+and inter-agent result transfer.
+
+Research coverage remains limited. The current system
+cannot independently establish market demand or willingness
+to pay across arbitrary commercial sectors.
+
+#### AI-Driven Executive Coordination
+
+A local AI-driven CEO coordinator has been implemented
+alongside the existing rule-based coordination mechanism.
+
+The AI coordinator can generate structured task proposals,
+select agents, establish priorities, delegate research and
+artifact creation, and evaluate previous task outcomes.
+
+Task proposals are programmatically validated before
+admission to the persistent task queue.
+
+The initial live AI coordination trial demonstrated
+technical feasibility but insufficient decision reliability.
+
+During that trial, one of six proposed tasks was accepted.
+No digital artifact was completed fully autonomously.
+
+Subsequent improvements reduced the fixed CEO instruction
+context from 25,469 to 5,174 characters and introduced
+more explicit action options, rejection feedback,
+error classification and persistent model invocation limits.
+
+A subsequent development cycle included an unsuccessful
+initial run and a separate verification run following
+an implementation correction.
+
+Across these runs, four of seven proposed actions were
+accepted. Of four proposed executable agent tasks,
+three were accepted.
+
+Two agent tasks completed without manually initiated retries.
+
+The AI coordinator independently continued an alternative
+commercial project after a research task failed, delegated
+digital artifact creation and initiated subsequent financial
+evaluation based on successful structural validation.
+
+The resulting Watercolour Swatch Journal Worksheet prototype
+passed all five automated structural checks.
+
+Its print layout, commercial suitability and market demand
+have not yet been validated.
+
+Automatic retry and correction mechanisms have been
+validated using synthetic model responses. Successful
+automatic task recovery with a live local AI model
+remains to be demonstrated.
+
+Some subsequent decision validation improvements have not
+yet been retested in a live model trial.
+
+Commercial reasoning, approval request accuracy and
+long-duration autonomous operation require further validation.
+
+#### Recovery and Operational Boundaries
 
 Source code restoration was previously verified, with all
 24 tests available at that development stage passing in
@@ -903,13 +998,17 @@ the restored environment.
 
 The current browser runtime implementation is restricted
 to reviewed software templates and permitted modifications.
+
 It does not provide virtual-machine-level isolation and
 must not be used to execute arbitrary untrusted code.
 
 Continuous autonomous production operation remains
 disabled pending further development and validation.
 
-Last updated: December 16, 2026.
+No commercial sales or revenue have yet been established
+through the autonomous production system.
+
+Last updated: December 17, 2026.
 
 ## Confidentiality & Public Documentation
 
