@@ -862,6 +862,11 @@ testing and evaluation.
 - [ ] Scalability testing
 - [ ] Continuous autonomous production operation
 - [ ] Production-ready deployment
+- [ ] Virtual machine-based workload isolation
+- [ ] Disposable virtualized software testing environments
+- [ ] Segregated development, staging and production environments
+- [ ] Virtual machine snapshot and recovery automation
+- [ ] Dedicated business environment isolation
 
 ### Validation Status
 
