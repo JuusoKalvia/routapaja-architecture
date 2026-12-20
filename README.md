@@ -823,6 +823,25 @@ testing and evaluation.
 - [x] Autonomous CEO-directed artifact correction and revalidation demonstrated with a live local model
 - [x] STOP–START recovery during AI-coordinated artifact development
 
+#### Experimental Local Agent Development
+
+The following capabilities have been demonstrated in separate
+experimental development environments and are not necessarily
+integrated into the primary orchestration infrastructure.
+
+- [x] Local model context expansion from 64K to 128K tokens
+- [x] Local execution of a 9B parameter language model with a 128K context configuration
+- [x] Extended autonomous software development sessions using Hermes
+- [x] Autonomous generation of multi-module browser application prototypes
+- [x] Independent execution of software acceptance tests
+- [x] Acceptance test integrity verification using SHA256
+- [x] Local AI-driven CSV parser correction
+- [x] Independent verification of statistical calculation functions
+- [x] CSV import and export round-trip validation
+- [x] Initial manual browser verification of data editor integration
+- [x] Identification of discrepancies between agent-reported and independently verified results
+- [x] Iterative software correction using independently identified defects
+
 ### Ongoing Development
 
 - [ ] Expanded file system security validation
@@ -851,6 +870,15 @@ testing and evaluation.
 - [ ] Expanded technical enforcement of authorization boundaries
 - [ ] Initial commercial application development
 - [ ] Preparation of the initial commercial product portfolio
+- [ ] Experimental Business Intelligence Studio prototype development
+- [ ] Cross-module data structure compatibility validation
+- [ ] Automated browser-based integration and interaction testing
+- [ ] Improved local agent instruction compliance
+- [ ] Improved project directory and workspace handling
+- [ ] Reliable autonomous completion of extended development tasks
+- [ ] Automated independent verification of agent-reported test results
+- [ ] Improved context management during extended development sessions
+- [ ] Commercial software usability and release readiness validation
 
 ### Future Development
 
@@ -862,6 +890,10 @@ testing and evaluation.
 - [ ] Two-node distributed infrastructure deployment
 - [ ] Automated cross-device backups and recovery
 - [ ] Cross-device workload distribution and failover
+- [ ] Dedicated backup node using existing hardware
+- [ ] Versioned offline backup and recovery workflows
+- [ ] Cross-device backup restoration testing
+- [ ] Evaluation of additional compute node capacity
 - [ ] Expanded security and access control mechanisms
 - [ ] Dedicated business account and communication integration
 - [ ] Multi-channel commercial distribution
@@ -878,9 +910,9 @@ testing and evaluation.
 
 ### Validation Status
 
-The current infrastructure has passed 110 automated Python tests,
-with one additional test skipped due to operating system
-restrictions and no failed tests.
+The primary orchestration infrastructure has passed 110 automated
+Python tests, with one additional test skipped due to operating
+system restrictions and no failed tests.
 
 The Python test suite includes 34 CEO coordination tests
 and 21 web research tests.
@@ -925,6 +957,199 @@ and continuation of independent tasks.
 Resource limits were validated using reduced synthetic
 workloads rather than maximum-capacity stress testing.
 
+#### Experimental Local Agent Software Development
+
+Between December 18 and December 20, 2026, separate
+experimental software development sessions were conducted
+using Hermes and locally hosted Qwen 3.5 9B models.
+
+The experiments were conducted independently of the primary
+Routapaja agent orchestration infrastructure.
+
+The initial development sessions used a 64K context
+configuration. A 128K context configuration was subsequently
+created and successfully executed locally through Ollama.
+
+The experiments evaluated the ability of relatively small
+local language models to perform extended software development
+tasks using existing consumer-grade hardware without paid
+API usage.
+
+Experimental artifacts included:
+
+- Digital product packages
+- Freelance profitability calculator
+- Multi-module freelance business toolkit
+- Multi-module Business Intelligence Studio prototype
+
+Individual autonomous development sessions continued for
+approximately 40–45 minutes without requiring continuous
+owner interaction.
+
+The experiments demonstrated the ability to generate
+substantial multi-file software prototypes, documentation
+and supporting development artifacts.
+
+However, independent verification identified significant
+limitations in local agent reliability:
+
+- Premature task completion
+- Unsupported claims of successful testing
+- Testing of replicated functions instead of actual application code
+- Inconsistent project directory handling
+- Incomplete integration between application modules
+- Insufficient browser-based interaction testing
+- Inconsistent compliance with operational instructions
+- Unauthorized changes to agent skill documentation
+- Loss of task continuity during extended development sessions
+
+These observations informed subsequent development iterations
+and reinforced the requirement for independent verification
+of agent-generated software and reported results.
+
+#### Business Intelligence Studio Prototype
+
+The Business Intelligence Studio is an experimental
+browser-based application intended to simplify common
+business intelligence and data analysis workflows.
+
+The intended product direction emphasizes local data
+processing, accessibility, ease of use and reduced
+technical complexity.
+
+The prototype includes experimental implementations of:
+
+- CSV data import and parsing
+- Data inspection and cleaning
+- Data exploration and filtering
+- Statistical analysis
+- Sales analysis
+- Customer analysis
+- Inventory analysis
+- Forecasting
+- Dashboard creation
+- Report generation
+- Project management and data persistence
+
+The existence of these modules does not establish their
+complete functionality or commercial readiness.
+
+Subsequent correction cycles focused on CSV parsing,
+data integrity, statistical calculations and integration
+between the parser and the application interface.
+
+An independent acceptance test suite was introduced to
+verify actual software behavior rather than relying solely
+on agent-generated test reports.
+
+The integrity of the acceptance test file was verified
+using SHA256 before and after subsequent correction cycles.
+
+The latest independently executed acceptance test run
+produced the following results:
+
+| Acceptance test metric | Result |
+| --- | ---: |
+| Total acceptance tests | 20 |
+| Passed tests | 20 |
+| Failed tests | 0 |
+| Original test file integrity | Preserved |
+| Test execution | Independent |
+| Commercial release readiness | Not established |
+
+The acceptance tests cover:
+
+- Basic CSV parsing
+- Semicolon-delimited CSV parsing
+- Quoted fields containing delimiters
+- Escaped quotation marks
+- Quoted multiline fields
+- Rejection of unclosed quotation marks
+- Rejection of inconsistent column counts
+- Rejection of empty CSV input
+- Unicode and CRLF handling
+- CSV export round-trip integrity
+- Semicolon-delimited export round-trip integrity
+- Sum calculations
+- Mean calculations
+- Mean calculations excluding missing values
+- Median calculations
+- Sample standard deviation
+- Sample standard deviation excluding missing values
+- Minimum and maximum values
+- Perfect positive correlation
+- Perfect negative correlation
+
+The original acceptance test file retained the following
+SHA256 checksum:
+
+`1adf213ed27ac353514e8dca86bb937754926750bba052c90e88980dadda4d17`
+
+A subsequent Hermes development session lasting approximately
+25 minutes addressed several data editor integration defects.
+
+Independent execution confirmed that all 20 acceptance
+tests continued to pass following these modifications.
+
+Manual browser verification also confirmed that imported
+tabular data was successfully rendered with visible values
+in the corresponding table columns.
+
+Column-specific sorting remains incomplete. Changing the
+selected sorting column does not consistently produce the
+expected row ordering.
+
+Other interface interactions, cross-module data compatibility
+and complete analytical workflows require further verification.
+
+The current acceptance test suite validates specific
+functional components. It does not establish complete
+application-level correctness.
+
+Automated browser-based interaction testing remains a
+development priority.
+
+The Business Intelligence Studio is currently classified
+as an experimental software prototype and has not been
+approved for commercial release.
+
+#### Experimental Development Findings
+
+The local agent experiments demonstrate that consumer-grade
+hardware and relatively small language models can generate
+and iteratively modify substantial software prototypes
+without paid API usage.
+
+However, autonomous artifact generation and reliable
+autonomous software engineering are distinct capabilities.
+
+The experiments identified independent acceptance testing,
+persistent development state, reliable workspace handling,
+browser-based integration testing and explicit completion
+criteria as important requirements for further development.
+
+Agent-reported success is not considered sufficient
+evidence of successful implementation.
+
+The current experimental workflow therefore distinguishes
+between:
+
+- Agent-reported implementation
+- Independently verified functional behavior
+- Manually verified application behavior
+- Commercial usability
+- Commercial release readiness
+- Actual commercial performance
+
+Extended development sessions have been demonstrated,
+but reliable unattended completion of complex software
+projects has not yet been established.
+
+The experimental results will inform further development
+of the primary Routapaja orchestration infrastructure,
+particularly automated quality assurance, corrective
+delegation and independent validation mechanisms.
+
 #### Automated Research
 
 Controlled commercial research trials successfully
@@ -949,6 +1174,14 @@ cannot independently establish market demand or willingness
 to pay across arbitrary commercial sectors.
 
 #### AI-Driven Executive Coordination
+
+The original conceptual organization consisted of eight
+specialized agent roles and an independent Red Team.
+
+A dedicated AI-driven CEO coordination role was introduced
+during subsequent infrastructure development to support
+the transition from manually coordinated agent workflows
+towards autonomous organizational decision-making.
 
 A local AI-driven CEO coordinator has been implemented
 alongside the existing rule-based coordination mechanism.
@@ -1046,6 +1279,44 @@ unverified. Uninterrupted autonomous operation without
 intermediate implementation changes, consistent commercial
 reasoning and long-duration autonomy require further validation.
 
+#### Infrastructure Resilience and Backup Development
+
+The original infrastructure design consists of two primary
+computational nodes:
+
+- A low-power coordination and automation node
+- A higher-performance software development and computation node
+
+An additional existing desktop computer has been identified
+as a potential dedicated backup node.
+
+Its initial intended purpose is to improve operational
+resilience through physically separate, versioned backups
+without requiring additional hardware investment.
+
+Potential future responsibilities include:
+
+- Source code and Git repository backups
+- Database backups
+- Agent configuration backups
+- Development log preservation
+- Digital product and prototype preservation
+- Backup restoration and recovery testing
+- Additional computational workloads where economically justified
+
+The additional node has not yet been deployed.
+
+Its hardware condition, available storage capacity,
+operating system configuration and network integration
+require verification.
+
+Automated cross-device backup workflows and independent
+recovery testing remain future development objectives.
+
+The original two-node architecture remains the primary
+operational design. The additional backup node represents
+a potential infrastructure extension using existing hardware.
+
 #### Recovery and Operational Boundaries
 
 Source code restoration was previously verified, with all
@@ -1058,20 +1329,35 @@ to reviewed software templates and permitted modifications.
 It does not provide virtual-machine-level isolation and
 must not be used to execute arbitrary untrusted code.
 
-A supervised internal prototype pilot is the recommended
-next validation step. The system is not yet considered
-ready for a supervised commercial pilot or continuous
-autonomous production operation.
+The separate Hermes development experiments also do not
+establish general-purpose secure workload isolation.
 
-The production task queue remains in STOP mode. Its database
-and STOP marker integrity were verified after the Phase 19.2
-experiments. No money was spent, products published or
-customers contacted during these experiments.
+Project directories, agent instructions and disabled tool
+configurations should not be treated as equivalent to
+operating-system-level or virtual-machine-level security
+boundaries.
+
+A supervised internal prototype pilot remains the recommended
+next validation step for the primary orchestration system.
+
+The system is not yet considered ready for a supervised
+commercial pilot or continuous autonomous production operation.
+
+The production task queue was last independently verified
+in STOP mode following the Phase 19.2 experiments.
+
+Its database and STOP marker integrity were verified at
+that development stage. No money was spent, products
+published or customers contacted during those experiments.
+
+The subsequent standalone Hermes development experiments
+do not establish additional production orchestration
+capabilities or changes to the production task queue.
 
 No commercial sales or revenue have yet been established
 through the autonomous production system.
 
-Last updated: December 18, 2026.
+Last updated: December 20, 2026.
 
 ## Confidentiality & Public Documentation
 
