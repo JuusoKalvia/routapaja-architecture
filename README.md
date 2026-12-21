@@ -716,10 +716,8 @@ technical reliability, security enforcement and
 financial sustainability remain subject to implementation,
 testing and evaluation.
 
-## Development Roadmap
-
-### Established Design
-
+Development Roadmap
+Established Design
 - [x] Strategic project objectives
 - [x] Multi-agent organizational structure
 - [x] Specialized agent role definitions
@@ -735,9 +733,7 @@ testing and evaluation.
 - [x] Continuous improvement framework
 - [x] Commercial evaluation principles
 - [x] Initial commercial pilot strategy
-
-### Implemented and Validated
-
+Implemented and Validated
 - [x] Local AI model integration
 - [x] Automated agent task execution
 - [x] Persistent SQLite-based task queue
@@ -822,13 +818,10 @@ testing and evaluation.
 - [x] Structural validation of owner approval requests
 - [x] Autonomous CEO-directed artifact correction and revalidation demonstrated with a live local model
 - [x] STOP–START recovery during AI-coordinated artifact development
-
-#### Experimental Local Agent Development
-
+Experimental Local Agent Development
 The following capabilities have been demonstrated in separate
 experimental development environments and are not necessarily
 integrated into the primary orchestration infrastructure.
-
 - [x] Local model context expansion from 64K to 128K tokens
 - [x] Local execution of a 9B parameter language model with a 128K context configuration
 - [x] Extended autonomous software development sessions using Hermes
@@ -841,9 +834,17 @@ integrated into the primary orchestration infrastructure.
 - [x] Initial manual browser verification of data editor integration
 - [x] Identification of discrepancies between agent-reported and independently verified results
 - [x] Iterative software correction using independently identified defects
-
-### Ongoing Development
-
+Public Website and Supervised Product Release
+- [x] Public bilingual website deployed on a custom domain
+- [x] GitHub-triggered automatic Cloudflare production deployment
+- [x] Initial free browser tools published
+- [x] Live Stripe account and EUR payout account configured
+- [x] Supervised local-agent-to-cloud-agent product development workflow
+- [x] First versioned, independently reviewed application release package
+- [x] International currency support and localized PDF reporting
+- [x] Owner acceptance testing and explicit release authorization
+- [x] First substantial browser application published and production-tested
+Ongoing Development
 - [ ] Expanded file system security validation
 - [ ] General-purpose secure agent tool integration
 - [ ] General-purpose isolated software runtime environment
@@ -868,7 +869,7 @@ integrated into the primary orchestration infrastructure.
 - [ ] Dynamic computational resource allocation
 - [ ] Automated operational reporting
 - [ ] Expanded technical enforcement of authorization boundaries
-- [ ] Initial commercial application development
+- [ ] Development of additional commercial applications and first paid product
 - [ ] Preparation of the initial commercial product portfolio
 - [ ] Experimental Business Intelligence Studio prototype development
 - [ ] Cross-module data structure compatibility validation
@@ -879,9 +880,7 @@ integrated into the primary orchestration infrastructure.
 - [ ] Automated independent verification of agent-reported test results
 - [ ] Improved context management during extended development sessions
 - [ ] Commercial software usability and release readiness validation
-
-### Future Development
-
+Future Development
 - [ ] Cross-platform AI model evaluation
 - [ ] Automated performance benchmarking
 - [ ] Expanded local AI model integration
@@ -907,9 +906,7 @@ integrated into the primary orchestration infrastructure.
 - [ ] Segregated development, staging and production environments
 - [ ] Virtual machine snapshot and recovery automation
 - [ ] Dedicated business environment isolation
-
-### Validation Status
-
+Validation Status
 The primary orchestration infrastructure has passed 110 automated
 Python tests, with one additional test skipped due to operating
 system restrictions and no failed tests.
@@ -924,9 +921,7 @@ Validated capabilities include task orchestration, dependency
 management, failure recovery, bounded autonomous coordination,
 controlled file operations, multi-file artifact generation,
 automated correction workflows and restricted web research.
-
-#### Autonomous Software Development
-
+Autonomous Software Development
 Two controlled autonomous software development trials
 successfully demonstrated multi-file software creation,
 static error detection, autonomous correction and
@@ -956,9 +951,7 @@ and continuation of independent tasks.
 
 Resource limits were validated using reduced synthetic
 workloads rather than maximum-capacity stress testing.
-
-#### Experimental Local Agent Software Development
-
+Experimental Local Agent Software Development
 Between December 18 and December 20, 2026, separate
 experimental software development sessions were conducted
 using Hermes and locally hosted Qwen 3.5 9B models.
@@ -976,12 +969,10 @@ tasks using existing consumer-grade hardware without paid
 API usage.
 
 Experimental artifacts included:
-
 - Digital product packages
 - Freelance profitability calculator
 - Multi-module freelance business toolkit
 - Multi-module Business Intelligence Studio prototype
-
 Individual autonomous development sessions continued for
 approximately 40–45 minutes without requiring continuous
 owner interaction.
@@ -992,7 +983,6 @@ and supporting development artifacts.
 
 However, independent verification identified significant
 limitations in local agent reliability:
-
 - Premature task completion
 - Unsupported claims of successful testing
 - Testing of replicated functions instead of actual application code
@@ -1002,13 +992,10 @@ limitations in local agent reliability:
 - Inconsistent compliance with operational instructions
 - Unauthorized changes to agent skill documentation
 - Loss of task continuity during extended development sessions
-
 These observations informed subsequent development iterations
 and reinforced the requirement for independent verification
 of agent-generated software and reported results.
-
-#### Business Intelligence Studio Prototype
-
+Business Intelligence Studio Prototype
 The Business Intelligence Studio is an experimental
 browser-based application intended to simplify common
 business intelligence and data analysis workflows.
@@ -1018,7 +1005,6 @@ processing, accessibility, ease of use and reduced
 technical complexity.
 
 The prototype includes experimental implementations of:
-
 - CSV data import and parsing
 - Data inspection and cleaning
 - Data exploration and filtering
@@ -1030,7 +1016,6 @@ The prototype includes experimental implementations of:
 - Dashboard creation
 - Report generation
 - Project management and data persistence
-
 The existence of these modules does not establish their
 complete functionality or commercial readiness.
 
@@ -1047,18 +1032,14 @@ using SHA256 before and after subsequent correction cycles.
 
 The latest independently executed acceptance test run
 produced the following results:
-
-| Acceptance test metric | Result |
-| --- | ---: |
-| Total acceptance tests | 20 |
-| Passed tests | 20 |
-| Failed tests | 0 |
-| Original test file integrity | Preserved |
-| Test execution | Independent |
-| Commercial release readiness | Not established |
-
+Acceptance test metric	Result
+Total acceptance tests	20
+Passed tests	20
+Failed tests	0
+Original test file integrity	Preserved
+Test execution	Independent
+Commercial release readiness	Not established
 The acceptance tests cover:
-
 - Basic CSV parsing
 - Semicolon-delimited CSV parsing
 - Quoted fields containing delimiters
@@ -1079,11 +1060,10 @@ The acceptance tests cover:
 - Minimum and maximum values
 - Perfect positive correlation
 - Perfect negative correlation
-
 The original acceptance test file retained the following
 SHA256 checksum:
 
-`1adf213ed27ac353514e8dca86bb937754926750bba052c90e88980dadda4d17`
+1adf213ed27ac353514e8dca86bb937754926750bba052c90e88980dadda4d17
 
 A subsequent Hermes development session lasting approximately
 25 minutes addressed several data editor integration defects.
@@ -1112,9 +1092,7 @@ development priority.
 The Business Intelligence Studio is currently classified
 as an experimental software prototype and has not been
 approved for commercial release.
-
-#### Experimental Development Findings
-
+Experimental Development Findings
 The local agent experiments demonstrate that consumer-grade
 hardware and relatively small language models can generate
 and iteratively modify substantial software prototypes
@@ -1133,14 +1111,12 @@ evidence of successful implementation.
 
 The current experimental workflow therefore distinguishes
 between:
-
 - Agent-reported implementation
 - Independently verified functional behavior
 - Manually verified application behavior
 - Commercial usability
 - Commercial release readiness
 - Actual commercial performance
-
 Extended development sessions have been demonstrated,
 but reliable unattended completion of complex software
 projects has not yet been established.
@@ -1149,9 +1125,76 @@ The experimental results will inform further development
 of the primary Routapaja orchestration infrastructure,
 particularly automated quality assurance, corrective
 delegation and independent validation mechanisms.
+Public Website and First Supervised Application Release
+On December 21, 2026, the bilingual Routapaja website was
+published on its own domain using the existing GitHub and
+Cloudflare deployment integration. Initial free tools include
+Focus Timer, Percentage Calculator and Word Counter.
 
-#### Automated Research
+Stripe was activated in live mode, an EUR payout account was
+connected and automatic weekly payouts were configured.
+Actual customer payments and payouts have not yet been verified.
 
+Later that day, Routapaja Electricity Consumption Calculator 1.0
+was released as a free browser application. It represents the
+first substantial, versioned application completed through a
+supervised hybrid development and release workflow, rather than
+the first tool published on the website.
+
+The initial implementation was produced and iteratively repaired
+using standalone Hermes experiments. Codex subsequently completed
+application refinement, branding, reporting, browser testing,
+website integration and publication. The owner manually verified
+application behavior and saved PDF output and authorized release.
+
+The released application supports Finnish and English, multiple
+appliances, daily, monthly and annual consumption and cost
+calculations, 33 currencies, localized monetary formatting and
+print-ready PDF reports. Currency selection does not perform
+exchange-rate conversion. The calculator requires no external
+runtime API or paid application dependency.
+Release verification metric	Result
+Supported currencies	33/33
+Packaged PDF comparisons	192 passed
+Integrated website PDF comparisons	68 passed
+Responsive layout checks	304 passed
+Website automated tests	10/10 passed
+Cloudflare dry run and local release crawl	Passed
+Public language versions	HTTP 200
+Live reference calculations	6/6 passed
+Live asset comparison against verified build	Passed
+Live language switching and PDF generation	Passed
+Live homepage, tool listings and sitemap	Passed
+Browser console errors during production verification	None reported
+The automated results above were reported by Codex. The owner
+separately verified the calculator and saved PDF before release.
+Physical printing and Safari and Firefox compatibility remain
+unverified. Mobile layout testing does not establish physical
+mobile-device compatibility.
+
+Public application:
+- English: https://routapaja.com/tools/electricity-consumption-calculator/
+- Finnish: https://routapaja.com/fi/tools/electricity-consumption-calculator/
+Published website commit:
+bacf469b0963834b2ad1f5405bc59a31f63b2f25
+
+The release was published through a GitHub push and the existing
+automatic Cloudflare deployment. Codex reported successful live
+verification and a clean, synchronized local repository. No direct
+Wrangler deployment, DNS or authentication changes were required.
+
+This milestone demonstrates a supervised product development,
+quality assurance and public deployment workflow using local and
+cloud-based agents. It does not establish autonomous production
+capability within the primary orchestration infrastructure.
+
+The reusable currency configuration, application styling, report
+layout and release verification approach provide a foundation for
+subsequent products. The next planned commercial applications are
+an electronic vehicle maintenance log and a renovation application.
+Neither has been approved for release. No sales or revenue have
+been established, and market demand remains unverified.
+Automated Research
 Controlled commercial research trials successfully
 demonstrated public web data retrieval, persistent source
 storage and transfer of research findings between agents
@@ -1172,9 +1215,7 @@ and inter-agent result transfer.
 Research coverage remains limited. The current system
 cannot independently establish market demand or willingness
 to pay across arbitrary commercial sectors.
-
-#### AI-Driven Executive Coordination
-
+AI-Driven Executive Coordination
 The original conceptual organization consisted of eight
 specialized agent roles and an independent Red Team.
 
@@ -1233,21 +1274,18 @@ project continuation.
 
 Three separate experiments were conducted using the locally
 hosted qwen35-64k model through Ollama.
-
-| Live model experiment metric | Result |
-| --- | ---: |
-| Planning rounds | 7 |
-| Proposed actions | 11 |
-| Accepted actions | 6 (54.5%) |
-| Unaccepted actions | 5 |
-| Independently completed tasks | 5 |
-| Automatic task retries | 0 |
-| Corrected plans | 1 |
-| Automatic artifact corrections | 1 |
-| Validated final artifacts | 1 |
-| Local model calls | 12 |
-| Total execution time | 228.7 seconds |
-
+Live model experiment metric	Result
+Planning rounds	7
+Proposed actions	11
+Accepted actions	6 (54.5%)
+Unaccepted actions	5
+Independently completed tasks	5
+Automatic task retries	0
+Corrected plans	1
+Automatic artifact corrections	1
+Validated final artifacts	1
+Local model calls	12
+Total execution time	228.7 seconds
 The local AI coordinator delegated the creation of a printable
 household food waste tracking worksheet. An intentionally
 introduced heading error was detected during validation.
@@ -1278,15 +1316,11 @@ Artifact usability, print layout and market demand remain
 unverified. Uninterrupted autonomous operation without
 intermediate implementation changes, consistent commercial
 reasoning and long-duration autonomy require further validation.
-
-#### Infrastructure Resilience and Backup Development
-
+Infrastructure Resilience and Backup Development
 The original infrastructure design consists of two primary
 computational nodes:
-
 - A low-power coordination and automation node
 - A higher-performance software development and computation node
-
 An additional existing desktop computer has been identified
 as a potential dedicated backup node.
 
@@ -1295,7 +1329,6 @@ resilience through physically separate, versioned backups
 without requiring additional hardware investment.
 
 Potential future responsibilities include:
-
 - Source code and Git repository backups
 - Database backups
 - Agent configuration backups
@@ -1303,7 +1336,6 @@ Potential future responsibilities include:
 - Digital product and prototype preservation
 - Backup restoration and recovery testing
 - Additional computational workloads where economically justified
-
 The additional node has not yet been deployed.
 
 Its hardware condition, available storage capacity,
@@ -1316,9 +1348,7 @@ recovery testing remain future development objectives.
 The original two-node architecture remains the primary
 operational design. The additional backup node represents
 a potential infrastructure extension using existing hardware.
-
-#### Recovery and Operational Boundaries
-
+Recovery and Operational Boundaries
 Source code restoration was previously verified, with all
 24 tests available at that development stage passing in
 the restored environment.
@@ -1357,7 +1387,13 @@ capabilities or changes to the production task queue.
 No commercial sales or revenue have yet been established
 through the autonomous production system.
 
-Last updated: December 20, 2026.
+The supervised website and application release on December 21,
+2026 was conducted separately from the primary autonomous
+orchestration system. Public product deployment has therefore
+been demonstrated, but autonomous production deployment and
+commercial performance remain unverified.
+
+Last updated: December 21, 2026.
 
 ## Confidentiality & Public Documentation
 
