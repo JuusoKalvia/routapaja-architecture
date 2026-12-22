@@ -844,7 +844,15 @@ Public Website and Supervised Product Release
 - [x] International currency support and localized PDF reporting
 - [x] Owner acceptance testing and explicit release authorization
 - [x] First substantial browser application published and production-tested
+Commercial Infrastructure and Checkout Validation
+- [x] Stripe Sandbox connectivity and webhook signing configuration verified
+- [x] Controlled discount configuration verified in Sandbox
+- [x] Protected HTTPS test environment prepared
+- [x] Commerce regression test suite passed (46 tests)
 Ongoing Development
+- [ ] End-to-end checkout and digital delivery validation
+- [ ] Physical Android and iOS test environment integration
+- [ ] Email delivery and provider quota verification
 - [ ] Expanded file system security validation
 - [ ] General-purpose secure agent tool integration
 - [ ] General-purpose isolated software runtime environment
@@ -881,6 +889,7 @@ Ongoing Development
 - [ ] Improved context management during extended development sessions
 - [ ] Commercial software usability and release readiness validation
 Future Development
+- [ ] Physical-device compatibility and cross-browser release validation
 - [ ] Cross-platform AI model evaluation
 - [ ] Automated performance benchmarking
 - [ ] Expanded local AI model integration
@@ -973,10 +982,9 @@ Experimental artifacts included:
 - Freelance profitability calculator
 - Multi-module freelance business toolkit
 - Multi-module Business Intelligence Studio prototype
-Individual autonomous development sessions continued for
-approximately 40–45 minutes without requiring continuous
-owner interaction.
-
+  Individual autonomous development sessions continued for
+  approximately 40–45 minutes without requiring continuous
+  owner interaction.
 The experiments demonstrated the ability to generate
 substantial multi-file software prototypes, documentation
 and supporting development artifacts.
@@ -992,9 +1000,9 @@ limitations in local agent reliability:
 - Inconsistent compliance with operational instructions
 - Unauthorized changes to agent skill documentation
 - Loss of task continuity during extended development sessions
-These observations informed subsequent development iterations
-and reinforced the requirement for independent verification
-of agent-generated software and reported results.
+  These observations informed subsequent development iterations
+  and reinforced the requirement for independent verification
+  of agent-generated software and reported results.
 Business Intelligence Studio Prototype
 The Business Intelligence Studio is an experimental
 browser-based application intended to simplify common
@@ -1016,9 +1024,8 @@ The prototype includes experimental implementations of:
 - Dashboard creation
 - Report generation
 - Project management and data persistence
-The existence of these modules does not establish their
-complete functionality or commercial readiness.
-
+  The existence of these modules does not establish their
+  complete functionality or commercial readiness.
 Subsequent correction cycles focused on CSV parsing,
 data integrity, statistical calculations and integration
 between the parser and the application interface.
@@ -1060,9 +1067,8 @@ The acceptance tests cover:
 - Minimum and maximum values
 - Perfect positive correlation
 - Perfect negative correlation
-The original acceptance test file retained the following
-SHA256 checksum:
-
+  The original acceptance test file retained the following
+  SHA256 checksum:
 1adf213ed27ac353514e8dca86bb937754926750bba052c90e88980dadda4d17
 
 A subsequent Hermes development session lasting approximately
@@ -1117,10 +1123,9 @@ between:
 - Commercial usability
 - Commercial release readiness
 - Actual commercial performance
-Extended development sessions have been demonstrated,
-but reliable unattended completion of complex software
-projects has not yet been established.
-
+  Extended development sessions have been demonstrated,
+  but reliable unattended completion of complex software
+  projects has not yet been established.
 The experimental results will inform further development
 of the primary Routapaja orchestration infrastructure,
 particularly automated quality assurance, corrective
@@ -1175,9 +1180,8 @@ mobile-device compatibility.
 Public application:
 - English: https://routapaja.com/tools/electricity-consumption-calculator/
 - Finnish: https://routapaja.com/fi/tools/electricity-consumption-calculator/
-Published website commit:
-bacf469b0963834b2ad1f5405bc59a31f63b2f25
-
+  Published website commit:
+  bacf469b0963834b2ad1f5405bc59a31f63b2f25
 The release was published through a GitHub push and the existing
 automatic Cloudflare deployment. Codex reported successful live
 verification and a clean, synchronized local repository. No direct
@@ -1194,6 +1198,23 @@ subsequent products. The next planned commercial applications are
 an electronic vehicle maintenance log and a renovation application.
 Neither has been approved for release. No sales or revenue have
 been established, and market demand remains unverified.
+Commercial Infrastructure and Checkout Validation
+As of December 23, 2026, the supervised commerce development
+workflow has progressed to controlled Stripe Sandbox verification.
+The webhook signing configuration and a discount reducing a EUR 9.90
+test price to EUR 1.00 were verified. A protected, time-limited HTTPS
+test environment was prepared, and all 46 commerce regression tests
+were reported as passing. Existing orders and entitlements were unchanged.
+
+These results do not establish successful end-to-end customer checkout,
+payment settlement, digital delivery or transactional email delivery.
+Physical Android and iOS testing has not yet been integrated into the
+verified development workflow. Email provider quota verification remains
+pending. No actual customer payment or payout has been verified in the
+available development updates.
+
+This work belongs to the supervised commercial development workflow,
+not the independently validated primary autonomous orchestration system.
 Automated Research
 Controlled commercial research trials successfully
 demonstrated public web data retrieval, persistent source
@@ -1321,9 +1342,8 @@ The original infrastructure design consists of two primary
 computational nodes:
 - A low-power coordination and automation node
 - A higher-performance software development and computation node
-An additional existing desktop computer has been identified
-as a potential dedicated backup node.
-
+  An additional existing desktop computer has been identified
+  as a potential dedicated backup node.
 Its initial intended purpose is to improve operational
 resilience through physically separate, versioned backups
 without requiring additional hardware investment.
@@ -1336,8 +1356,7 @@ Potential future responsibilities include:
 - Digital product and prototype preservation
 - Backup restoration and recovery testing
 - Additional computational workloads where economically justified
-The additional node has not yet been deployed.
-
+  The additional node has not yet been deployed.
 Its hardware condition, available storage capacity,
 operating system configuration and network integration
 require verification.
@@ -1393,7 +1412,7 @@ orchestration system. Public product deployment has therefore
 been demonstrated, but autonomous production deployment and
 commercial performance remain unverified.
 
-Last updated: December 21, 2026.
+Last updated: December 23, 2026.
 
 ## Confidentiality & Public Documentation
 
