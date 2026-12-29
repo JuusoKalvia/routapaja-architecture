@@ -1,38 +1,76 @@
-# Routapaja – Autonomous Multi-Agent Architecture
+# Routapaja – Autonomous Multi-Agent Architecture & Digital Business
 
-![Status](https://img.shields.io/badge/Status-In%20Development-orange)
+![Business](https://img.shields.io/badge/Business-Operating-brightgreen)
+![Commercial checkout](https://img.shields.io/badge/Commercial%20Checkout-Live-brightgreen)
+![Standard](https://img.shields.io/badge/Standard-1.0.1-brightgreen)
+![Pro](https://img.shields.io/badge/Pro-1.0.0--rc.4-orange)
 ![Architecture](https://img.shields.io/badge/Architecture-Multi--Agent-blue)
+![Orchestration](https://img.shields.io/badge/Autonomous%20Orchestration-Experimental-orange)
 ![Infrastructure](https://img.shields.io/badge/Infrastructure-Hybrid-blue)
 ![Governance](https://img.shields.io/badge/Governance-Human%20Oversight-green)
 ![Development](https://img.shields.io/badge/Development-AI%20Assisted-purple)
-![Focus](https://img.shields.io/badge/Focus-Autonomous%20Systems-lightgrey)
+
+**Last updated: December 29, 2026**
 
 ## Project Overview
 
-Routapaja is an independent research and development project
-focused on designing a modular multi-agent architecture for
-autonomous business operations, intelligent automation,
-software development and continuous improvement.
+Routapaja is an operating Finnish sole proprietorship, registered in the Trade Register and VAT register, developing digital products, software, intelligent automation and AI-assisted business processes.
 
-The project explores how artificial intelligence can be
-integrated into an organizational structure in which
-specialized agents cooperate, evaluate opportunities,
-develop solutions and execute authorized tasks under
-defined operational and financial constraints.
+This repository documents the architecture, experimental research and practical commercial implementation behind the business. The original research objective remains the development of a modular multi-agent architecture for increasingly autonomous business operations under defined operational, financial and security constraints.
 
-Rather than developing individual AI tools for isolated
-tasks, the objective is to establish a coordinated system
-capable of managing increasingly complex workflows with
-limited manual intervention.
+The work now consists of two distinct tracks:
 
-The architecture combines artificial intelligence,
-traditional software automation, business management,
-financial governance, risk assessment and hybrid computing
-infrastructure.
+- **Commercial production:** a publicly deployed bilingual website, self-service digital products, live payments, automated commerce infrastructure and a supervised software release process.
+- **Autonomous orchestration research:** a local multi-agent coordination system with persistent state, constrained execution, AI-driven planning and experimental validation. This is not yet a continuously autonomous production business.
 
-Routapaja is the current working name of the project.
-The project is not presented as an established or
-registered company.
+The architecture combines artificial intelligence, traditional software automation, business management, financial governance, risk assessment and hybrid computing infrastructure. Specialized agents cooperate, evaluate opportunities, develop solutions and execute authorized tasks. The human owner retains responsibility for business strategy, spending, publication and significant decisions.
+
+The first paid product, Vehicle Maintenance Log Standard, is now available commercially. A genuine EUR 1.00 discounted pilot payment was confirmed in Stripe Live on December 29, 2026. Customer-side delivery and installation, bank settlement and broader market demand are not yet confirmed.
+
+## Commercial and Research Snapshot
+
+| Area | Status as of December 29, 2026 |
+|---|---|
+| Business | Registered Finnish sole proprietorship; VAT registered |
+| Public website | Live, Finnish and English |
+| Vehicle Maintenance Log Standard | Commercially released; application package 1.0.1 |
+| Production commerce | Live checkout, signed webhooks and protected digital delivery deployed |
+| First real payment | EUR 1.00 pilot purchase confirmed in Stripe Live |
+| First customer delivery and installation | Awaiting confirmation |
+| Bank payout | Not yet confirmed |
+| Vehicle Maintenance Log Pro | RC4 verified locally; RC3 in protected staging; not commercially released |
+| Credential recovery | Centralized encrypted vault and recovery tests completed |
+| Owner licences and private application library | Planned / under development; not yet verified |
+| Autonomous multi-agent system | Experimental; separate from live commercial infrastructure |
+| Market validation | Initial paid pilot only; repeatable demand and profitability not established |
+
+### Public Website and Products
+
+| Resource | English | Finnish |
+|---|---|---|
+| Website | [Routapaja](https://routapaja.com/) | [Routapaja](https://routapaja.com/fi/) |
+| Store | [Store](https://routapaja.com/products/) | [Kauppa](https://routapaja.com/fi/products/) |
+| Vehicle Maintenance Log Standard | [Product page](https://routapaja.com/products/vehicle-maintenance-log-standard/) | [Tuotesivu](https://routapaja.com/fi/products/vehicle-maintenance-log-standard/) |
+| Electricity Consumption Calculator | [Free calculator](https://routapaja.com/tools/electricity-consumption-calculator/) | [Maksuton laskuri](https://routapaja.com/fi/tools/electricity-consumption-calculator/) |
+
+Standard is a one-time purchase at EUR 12.90, including Finnish VAT. The initial commercial checkout is intended for eligible Finnish consumers. International expansion remains a future objective.
+
+**Reading guide:** the diagrams below describe the intended autonomous architecture unless explicitly identified as the deployed commercial system. Historical test results refer to their respective development stages; they are not a claim that every subsystem has been tested again on the current release.
+
+## Contents
+
+- [Vision and objectives](#project-vision)
+- [Agent architecture](#system-architecture)
+- [Human governance](#human-governance--decision-authority)
+- [Hybrid infrastructure](#hybrid-computing-infrastructure)
+- [Technologies and development tools](#technologies--development-tools)
+- [Development roadmap](#development-roadmap)
+- [Research validation history](#research-validation-history)
+- [Commercial infrastructure](#commercial-infrastructure-and-checkout-validation)
+- [Commercial product portfolio](#commercial-product-portfolio)
+- [Credential management and recovery](#credential-management-and-recovery)
+- [Automated research and executive coordination](#automated-research)
+- [Competencies demonstrated](#competencies-demonstrated)
 
 ## Project Vision
 
@@ -129,6 +167,7 @@ perspectives during planning and execution.
 
 | Agent Role | Primary Responsibility |
 |---|---|
+| AI CEO / Coordinator | Bounded planning, task prioritization, delegation and review |
 | CTO | Technical strategy, system architecture and technology selection |
 | CMO | Marketing strategy, market positioning and commercial development |
 | COO | Operational coordination, workflow management and execution planning |
@@ -137,6 +176,8 @@ perspectives during planning and execution.
 | Growth Agent | Customer acquisition, distribution channels and growth opportunities |
 | Builder Agent | Technical development, implementation and testing |
 | Red Team | Critical evaluation, risk identification and challenge of proposed solutions |
+
+The CEO coordination role was added during subsequent experiments. The Red Team provides an independent critical perspective; the human owner remains the final decision authority.
 
 The role structure is designed to reduce dependence on
 a single general-purpose AI agent responsible for every
@@ -442,7 +483,9 @@ computing resources.
 |---|---|
 | Full | Maximum available computational capacity for demanding workloads |
 | Background | Lightweight execution while preserving system responsiveness |
-| Resource-Constrained | Computationally intensive tasks paused or deferred when resources are required elsewhere |
+| Gaming / Resource-Constrained | Computationally intensive tasks paused or deferred when resources are required elsewhere |
+| Offline | Lightweight coordination continues where available; demanding work is queued |
+| Failover | Available resources assume supported critical duties where feasible |
 
 This design is intended to enable productive use of
 existing computing resources without requiring dedicated
@@ -516,32 +559,23 @@ controlled continuation of interrupted workflows.
 
 ## Technologies & Development Tools
 
-Technologies and platforms used or considered
-within the project include:
+The technology stack is modular, with different tools serving research, development and commercial production.
 
-- Python
-- SQLite
-- Git and version control
-- AI-assisted software development
-- Large language models
-- Ollama
-- Local AI inference
-- Cloud-based AI services
-- Windows Task Scheduler
-- Structured workflow orchestration
-- Local computing infrastructure
-- Automated reporting
-- Project documentation and state management
+| Area | Technologies and tools | Scope |
+|---|---|---|
+| Experimental orchestration | Python, SQLite, persistent queues and structured task workflows | Implemented and tested in restricted research environments |
+| Local AI | Ollama, Qwen 3.5 9B, 64K / 128K context configurations | Experimental local inference and software development |
+| AI-assisted engineering | Hermes, OpenAI ChatGPT and Codex | Supervised hybrid development and independent acceptance testing |
+| Version control and release engineering | Git, GitHub, automated builds, versioned ZIP packages and SHA-256 integrity verification | Used in research and commercial releases |
+| Web applications | HTML, CSS, JavaScript, Node.js, progressive web apps, service workers, IndexedDB and JSON backup/restore | Browser-based products and commerce tooling |
+| Production hosting and data | Cloudflare, Workers, D1 and HTTPS | Public website and isolated staging / production commerce environments |
+| Payments and accounting records | Stripe Checkout, signed webhooks, Sandbox and Live environments, VAT and refund records | Deployed commercial infrastructure |
+| Transactional communication | Resend, authenticated sending domain, localized email and generated PDF receipts | Deployed; provider delivery tested |
+| Quality assurance | Python and JavaScript tests, Node.js test runner, Chrome and Playwright, synthetic provider tests, physical owner acceptance | Scope varies by release and subsystem |
+| Security and recovery | AES-256-GCM encrypted credential storage, access controls, integrity checks, offline backup and restoration | Implemented credential consolidation and recovery; ongoing hardening |
+| Local infrastructure | Windows, PowerShell, existing consumer hardware, Windows Task Scheduler | Development and planned hybrid coordination / automation |
 
-The technology stack is intentionally modular.
-
-Individual components may be replaced when alternative
-technologies become more suitable for operational
-requirements.
-
-The listed technologies represent the development
-environment and planned infrastructure rather than
-a claim that every component is fully integrated.
+Individual components may be replaced when alternative technologies become more suitable. Cross-provider model evaluation and fully integrated distributed workload management remain research objectives.
 
 ## Continuous Improvement Architecture
 
@@ -639,14 +673,9 @@ The intended governance framework incorporates:
 - Critical evaluation of proposed actions
 - Monitoring of operational results
 
-Future development includes technical enforcement
-of permission boundaries, stronger isolation between
-operational components and systematic evaluation
-of potential failure scenarios.
+The primary orchestration system still requires stronger technical enforcement of permissions, isolation between components and systematic evaluation of failure scenarios.
 
-These mechanisms are development objectives and
-should not be interpreted as independently verified
-production-level security controls.
+The separate commercial environment now implements scoped access, distinct staging and production resources, signed payment events, protected application delivery, tested backup/restore procedures and encrypted credential recovery. These controls are not a claim of comprehensive security certification or general-purpose isolation for autonomous agents.
 
 ## Design Principles
 
@@ -687,37 +716,22 @@ development of the project, including:
 - Maintaining project documentation
 - Evaluating practical commercial opportunities
 
-AI-assisted development is used throughout the
-project as a tool for research, design, evaluation
-and implementation.
+AI-assisted development is used throughout the project as a tool for research, design, evaluation and implementation. As founder and owner, I also lead product decisions, commercial release approval, customer experience, provider integration, payment and delivery validation, and operational risk management.
 
-Final strategic decisions and project ownership
-remain under human control.
+Final strategic decisions, responsibility and project ownership remain under human control.
 
 ## Current Development Status
 
-Routapaja is an active independent research and
-development project.
+Routapaja has progressed from an independent R&D initiative to an operating digital business. Its supervised commercial workflow now supports public product publication and live purchase processing. The first genuine paid pilot transaction establishes an initial commercial milestone, not proof of sustained market demand.
 
-The organizational structure, agent responsibilities,
-governance principles, financial boundaries and
-infrastructure requirements have been defined.
+The primary multi-agent orchestration system remains an experimental research environment. Its organizational structure, agent responsibilities, governance principles and infrastructure requirements are defined, and selected technical capabilities have been implemented and validated in controlled trials. Long-duration autonomous production, general-purpose secure execution, reliable commercial reasoning and independently demonstrated profitability remain open objectives.
 
-The project is progressing toward increasingly
-integrated technical implementation and operational
-testing.
+## Development Roadmap
 
-The intended architecture should not be interpreted
-as a fully autonomous production-ready business
-system.
+The completed research items below refer to their documented test scope, not unrestricted production readiness.
 
-Long-term autonomous execution, commercial performance,
-technical reliability, security enforcement and
-financial sustainability remain subject to implementation,
-testing and evaluation.
+### Established Design
 
-Development Roadmap
-Established Design
 - [x] Strategic project objectives
 - [x] Multi-agent organizational structure
 - [x] Specialized agent role definitions
@@ -733,7 +747,9 @@ Established Design
 - [x] Continuous improvement framework
 - [x] Commercial evaluation principles
 - [x] Initial commercial pilot strategy
-Implemented and Validated
+
+### Implemented and Validated – Primary Research Infrastructure
+
 - [x] Local AI model integration
 - [x] Automated agent task execution
 - [x] Persistent SQLite-based task queue
@@ -818,7 +834,9 @@ Implemented and Validated
 - [x] Structural validation of owner approval requests
 - [x] Autonomous CEO-directed artifact correction and revalidation demonstrated with a live local model
 - [x] STOP–START recovery during AI-coordinated artifact development
-Experimental Local Agent Development
+
+### Experimental Local Agent Development
+
 The following capabilities have been demonstrated in separate
 experimental development environments and are not necessarily
 integrated into the primary orchestration infrastructure.
@@ -834,7 +852,9 @@ integrated into the primary orchestration infrastructure.
 - [x] Initial manual browser verification of data editor integration
 - [x] Identification of discrepancies between agent-reported and independently verified results
 - [x] Iterative software correction using independently identified defects
-Public Website and Supervised Product Release
+
+### Public Website and Supervised Product Release
+
 - [x] Public bilingual website deployed on a custom domain
 - [x] GitHub-triggered automatic Cloudflare production deployment
 - [x] Initial free browser tools published
@@ -844,15 +864,34 @@ Public Website and Supervised Product Release
 - [x] International currency support and localized PDF reporting
 - [x] Owner acceptance testing and explicit release authorization
 - [x] First substantial browser application published and production-tested
-Commercial Infrastructure and Checkout Validation
-- [x] Stripe Sandbox connectivity and webhook signing configuration verified
+
+### Commercial Release Milestones
+
+- [x] Trade Register and VAT registration confirmed
+- [x] Stripe Sandbox connectivity and webhook signing verified
 - [x] Controlled discount configuration verified in Sandbox
-- [x] Protected HTTPS test environment prepared
-- [x] Commerce regression test suite passed (46 tests)
-Ongoing Development
-- [ ] End-to-end checkout and digital delivery validation
-- [ ] Physical Android and iOS test environment integration
-- [ ] Email delivery and provider quota verification
+- [x] Protected HTTPS test environment deployed
+- [x] Separate staging and production Workers and databases
+- [x] Sandbox purchase, recovery, delivery email and refund verification
+- [x] Bilingual customer documents and protected ZIP / PWA delivery
+- [x] VAT-aware checkout and durable purchase confirmation with PDF
+- [x] Verified transactional email sending domain and actual provider test deliveries
+- [x] Commercial Store and Standard product page published
+- [x] Standard 1.0.1 commercial release and live payment activation
+- [x] First genuine EUR 1.00 discounted pilot payment in Stripe Live
+- [x] Encrypted credential consolidation and verified restoration
+- [x] Pro RC4 local release candidate verification
+- [ ] Confirm first live customer's receipt, protected download and installation
+- [ ] Confirm first payment reconciliation and bank payout
+- [ ] Release Pro after targeted hosted and physical acceptance, including the upgrade workflow
+- [ ] Implement owner licences and a private mobile-friendly application library
+- [ ] Continue commercial monitoring and validate repeatable demand
+- [ ] Simplify future campaign management using provider-managed discounts
+- [ ] Continue physical-device and cross-browser acceptance evidence
+- [ ] Complete remaining credential hygiene and separate-machine recovery validation
+
+### Ongoing Research and Development
+
 - [ ] Expanded file system security validation
 - [ ] General-purpose secure agent tool integration
 - [ ] General-purpose isolated software runtime environment
@@ -877,8 +916,8 @@ Ongoing Development
 - [ ] Dynamic computational resource allocation
 - [ ] Automated operational reporting
 - [ ] Expanded technical enforcement of authorization boundaries
-- [ ] Development of additional commercial applications and first paid product
-- [ ] Preparation of the initial commercial product portfolio
+- [ ] Development and release of additional commercial applications
+- [ ] Expansion of the commercial product portfolio
 - [ ] Experimental Business Intelligence Studio prototype development
 - [ ] Cross-module data structure compatibility validation
 - [ ] Automated browser-based integration and interaction testing
@@ -888,7 +927,9 @@ Ongoing Development
 - [ ] Automated independent verification of agent-reported test results
 - [ ] Improved context management during extended development sessions
 - [ ] Commercial software usability and release readiness validation
-Future Development
+
+### Future Development
+
 - [ ] Physical-device compatibility and cross-browser release validation
 - [ ] Cross-platform AI model evaluation
 - [ ] Automated performance benchmarking
@@ -899,23 +940,27 @@ Future Development
 - [ ] Automated cross-device backups and recovery
 - [ ] Cross-device workload distribution and failover
 - [ ] Dedicated backup node using existing hardware
-- [ ] Versioned offline backup and recovery workflows
-- [ ] Cross-device backup restoration testing
+- [ ] Expand versioned offline backups to the broader distributed infrastructure
+- [ ] Cross-device backup restoration testing on independent physical hardware
 - [ ] Evaluation of additional compute node capacity
 - [ ] Expanded security and access control mechanisms
-- [ ] Dedicated business account and communication integration
+- [ ] Expand business account, communication and operational integrations
 - [ ] Multi-channel commercial distribution
-- [ ] Initial commercial pilot launch
-- [ ] Commercial performance validation
+- [ ] Expand the initial commercial pilot and verify customer outcomes
+- [ ] Commercial performance, repeat demand and profitability validation
 - [ ] Scalability testing
 - [ ] Continuous autonomous production operation
-- [ ] Production-ready deployment
+- [ ] Production-ready deployment of the experimental autonomous orchestration system
 - [ ] Virtual machine-based workload isolation
 - [ ] Disposable virtualized software testing environments
-- [ ] Segregated development, staging and production environments
+- [ ] Segregated development, staging and production environments for the primary agent orchestration system (already implemented separately for commerce)
 - [ ] Virtual machine snapshot and recovery automation
 - [ ] Dedicated business environment isolation
-Validation Status
+
+## Research Validation History
+
+### Validation Status
+
 The primary orchestration infrastructure has passed 110 automated
 Python tests, with one additional test skipped due to operating
 system restrictions and no failed tests.
@@ -930,7 +975,9 @@ Validated capabilities include task orchestration, dependency
 management, failure recovery, bounded autonomous coordination,
 controlled file operations, multi-file artifact generation,
 automated correction workflows and restricted web research.
-Autonomous Software Development
+
+## Autonomous Software Development
+
 Two controlled autonomous software development trials
 successfully demonstrated multi-file software creation,
 static error detection, autonomous correction and
@@ -960,7 +1007,9 @@ and continuation of independent tasks.
 
 Resource limits were validated using reduced synthetic
 workloads rather than maximum-capacity stress testing.
-Experimental Local Agent Software Development
+
+## Experimental Local Agent Software Development
+
 Between December 18 and December 20, 2026, separate
 experimental software development sessions were conducted
 using Hermes and locally hosted Qwen 3.5 9B models.
@@ -978,19 +1027,22 @@ tasks using existing consumer-grade hardware without paid
 API usage.
 
 Experimental artifacts included:
+
 - Digital product packages
 - Freelance profitability calculator
 - Multi-module freelance business toolkit
 - Multi-module Business Intelligence Studio prototype
-  Individual autonomous development sessions continued for
-  approximately 40–45 minutes without requiring continuous
-  owner interaction.
+
+Individual autonomous development sessions continued for
+approximately 40–45 minutes without requiring continuous
+owner interaction.
 The experiments demonstrated the ability to generate
 substantial multi-file software prototypes, documentation
 and supporting development artifacts.
 
 However, independent verification identified significant
 limitations in local agent reliability:
+
 - Premature task completion
 - Unsupported claims of successful testing
 - Testing of replicated functions instead of actual application code
@@ -1000,10 +1052,13 @@ limitations in local agent reliability:
 - Inconsistent compliance with operational instructions
 - Unauthorized changes to agent skill documentation
 - Loss of task continuity during extended development sessions
-  These observations informed subsequent development iterations
-  and reinforced the requirement for independent verification
-  of agent-generated software and reported results.
-Business Intelligence Studio Prototype
+
+These observations informed subsequent development iterations
+and reinforced the requirement for independent verification
+of agent-generated software and reported results.
+
+## Business Intelligence Studio Prototype
+
 The Business Intelligence Studio is an experimental
 browser-based application intended to simplify common
 business intelligence and data analysis workflows.
@@ -1013,6 +1068,7 @@ processing, accessibility, ease of use and reduced
 technical complexity.
 
 The prototype includes experimental implementations of:
+
 - CSV data import and parsing
 - Data inspection and cleaning
 - Data exploration and filtering
@@ -1024,8 +1080,9 @@ The prototype includes experimental implementations of:
 - Dashboard creation
 - Report generation
 - Project management and data persistence
-  The existence of these modules does not establish their
-  complete functionality or commercial readiness.
+
+The existence of these modules does not establish their
+complete functionality or commercial readiness.
 Subsequent correction cycles focused on CSV parsing,
 data integrity, statistical calculations and integration
 between the parser and the application interface.
@@ -1039,14 +1096,18 @@ using SHA256 before and after subsequent correction cycles.
 
 The latest independently executed acceptance test run
 produced the following results:
-Acceptance test metric	Result
-Total acceptance tests	20
-Passed tests	20
-Failed tests	0
-Original test file integrity	Preserved
-Test execution	Independent
-Commercial release readiness	Not established
+
+| Acceptance test metric | Result |
+|---|---|
+| Total acceptance tests | 20 |
+| Passed tests | 20 |
+| Failed tests | 0 |
+| Original test file integrity | Preserved |
+| Test execution | Independent |
+| Commercial release readiness | Not established |
+
 The acceptance tests cover:
+
 - Basic CSV parsing
 - Semicolon-delimited CSV parsing
 - Quoted fields containing delimiters
@@ -1067,9 +1128,10 @@ The acceptance tests cover:
 - Minimum and maximum values
 - Perfect positive correlation
 - Perfect negative correlation
-  The original acceptance test file retained the following
-  SHA256 checksum:
-1adf213ed27ac353514e8dca86bb937754926750bba052c90e88980dadda4d17
+
+The original acceptance test file retained the following SHA-256 checksum:
+
+`1adf213ed27ac353514e8dca86bb937754926750bba052c90e88980dadda4d17`
 
 A subsequent Hermes development session lasting approximately
 25 minutes addressed several data editor integration defects.
@@ -1098,7 +1160,9 @@ development priority.
 The Business Intelligence Studio is currently classified
 as an experimental software prototype and has not been
 approved for commercial release.
-Experimental Development Findings
+
+## Experimental Development Findings
+
 The local agent experiments demonstrate that consumer-grade
 hardware and relatively small language models can generate
 and iteratively modify substantial software prototypes
@@ -1117,20 +1181,24 @@ evidence of successful implementation.
 
 The current experimental workflow therefore distinguishes
 between:
+
 - Agent-reported implementation
 - Independently verified functional behavior
 - Manually verified application behavior
 - Commercial usability
 - Commercial release readiness
 - Actual commercial performance
-  Extended development sessions have been demonstrated,
-  but reliable unattended completion of complex software
-  projects has not yet been established.
+
+Extended development sessions have been demonstrated,
+but reliable unattended completion of complex software
+projects has not yet been established.
 The experimental results will inform further development
 of the primary Routapaja orchestration infrastructure,
 particularly automated quality assurance, corrective
 delegation and independent validation mechanisms.
-Public Website and First Supervised Application Release
+
+## Public Website and First Supervised Application Release
+
 On December 21, 2026, the bilingual Routapaja website was
 published on its own domain using the existing GitHub and
 Cloudflare deployment integration. Initial free tools include
@@ -1138,7 +1206,7 @@ Focus Timer, Percentage Calculator and Word Counter.
 
 Stripe was activated in live mode, an EUR payout account was
 connected and automatic weekly payouts were configured.
-Actual customer payments and payouts have not yet been verified.
+At that milestone, actual customer payments and payouts had not yet been verified. The first genuine customer payment was subsequently confirmed on December 29, 2026; bank settlement remains unconfirmed.
 
 Later that day, Routapaja Electricity Consumption Calculator 1.0
 was released as a free browser application. It represents the
@@ -1158,19 +1226,22 @@ calculations, 33 currencies, localized monetary formatting and
 print-ready PDF reports. Currency selection does not perform
 exchange-rate conversion. The calculator requires no external
 runtime API or paid application dependency.
-Release verification metric	Result
-Supported currencies	33/33
-Packaged PDF comparisons	192 passed
-Integrated website PDF comparisons	68 passed
-Responsive layout checks	304 passed
-Website automated tests	10/10 passed
-Cloudflare dry run and local release crawl	Passed
-Public language versions	HTTP 200
-Live reference calculations	6/6 passed
-Live asset comparison against verified build	Passed
-Live language switching and PDF generation	Passed
-Live homepage, tool listings and sitemap	Passed
-Browser console errors during production verification	None reported
+
+| Release verification metric | Result |
+|---|---|
+| Supported currencies | 33/33 |
+| Packaged PDF comparisons | 192 passed |
+| Integrated website PDF comparisons | 68 passed |
+| Responsive layout checks | 304 passed |
+| Website automated tests | 10/10 passed |
+| Cloudflare dry run and local release crawl | Passed |
+| Public language versions | HTTP 200 |
+| Live reference calculations | 6/6 passed |
+| Live asset comparison against verified build | Passed |
+| Live language switching and PDF generation | Passed |
+| Live homepage, tool listings and sitemap | Passed |
+| Browser console errors during production verification | None reported |
+
 The automated results above were reported by Codex. The owner
 separately verified the calculator and saved PDF before release.
 Physical printing and Safari and Firefox compatibility remain
@@ -1178,10 +1249,13 @@ unverified. Mobile layout testing does not establish physical
 mobile-device compatibility.
 
 Public application:
+
 - English: https://routapaja.com/tools/electricity-consumption-calculator/
 - Finnish: https://routapaja.com/fi/tools/electricity-consumption-calculator/
-  Published website commit:
-  bacf469b0963834b2ad1f5405bc59a31f63b2f25
+
+Published website commit:
+`bacf469b0963834b2ad1f5405bc59a31f63b2f25`
+
 The release was published through a GitHub push and the existing
 automatic Cloudflare deployment. Codex reported successful live
 verification and a clean, synchronized local repository. No direct
@@ -1192,30 +1266,137 @@ quality assurance and public deployment workflow using local and
 cloud-based agents. It does not establish autonomous production
 capability within the primary orchestration infrastructure.
 
-The reusable currency configuration, application styling, report
-layout and release verification approach provide a foundation for
-subsequent products. The next planned commercial applications are
-an electronic vehicle maintenance log and a renovation application.
-Neither has been approved for release. No sales or revenue have
-been established, and market demand remains unverified.
-Commercial Infrastructure and Checkout Validation
-As of December 23, 2026, the supervised commerce development
-workflow has progressed to controlled Stripe Sandbox verification.
-The webhook signing configuration and a discount reducing a EUR 9.90
-test price to EUR 1.00 were verified. A protected, time-limited HTTPS
-test environment was prepared, and all 46 commerce regression tests
-were reported as passing. Existing orders and entitlements were unchanged.
+The reusable currency configuration, application styling, report layout and release verification approach provided a foundation for subsequent products, including the Vehicle Maintenance Log commercial releases.
 
-These results do not establish successful end-to-end customer checkout,
-payment settlement, digital delivery or transactional email delivery.
-Physical Android and iOS testing has not yet been integrated into the
-verified development workflow. Email provider quota verification remains
-pending. No actual customer payment or payout has been verified in the
-available development updates.
+## Commercial Infrastructure and Checkout Validation
 
-This work belongs to the supervised commercial development workflow,
-not the independently validated primary autonomous orchestration system.
-Automated Research
+### From Sandbox to production (December 23–29, 2026)
+
+On December 23, the supervised commerce workflow had reached controlled Stripe Sandbox verification. Signed webhook configuration and a discount reducing the then-current EUR 9.90 test price to EUR 1.00 were verified. A protected, time-limited HTTPS environment was prepared, and all 46 commerce regression tests reported at that stage passed.
+
+Subsequent testing verified actual Stripe Sandbox purchases, transactional emails through Resend, purchase recovery, protected application delivery, VAT calculations and refunds. A genuine Sandbox refund revoked the corresponding entitlement within three seconds; active-session revocation was separately tested through automated regressions. None of these Sandbox transactions involved real customer expenditure.
+
+The commercial infrastructure was then deployed in stages, with checkout locked during configuration and verification. The public bilingual Store was published, the dedicated commerce domain and transactional sender were configured, and the production environment was isolated from Sandbox and staging.
+
+The final production checkout was opened on December 29 following owner approval. Standard is available for EUR 12.90 including 25.5% Finnish VAT. A limited discounted pilot is being used to verify real customer-facing operation alongside general retail availability.
+
+### Deployed commercial architecture
+
+```mermaid
+flowchart TD
+    A[Public bilingual website and Store] --> B[Production commerce Worker]
+    B --> C[Stripe Checkout]
+    C --> D[Signed payment webhook]
+    D --> E[Payment verification and event processing]
+    E --> F[(Production D1 database)]
+    F --> G[Order, VAT record and entitlement]
+    G --> H[Transactional confirmation email and PDF]
+    H --> I[Resend]
+    G --> J[Protected digital delivery]
+    J --> K[Installable PWA or ZIP package]
+    K --> L[Local offline application data]
+    M[Purchase recovery] --> G
+    N[Refund event] --> E
+    N --> O[Revoke future protected access]
+    P[Isolated staging Worker and D1] --> Q[Stripe Sandbox and controlled test delivery]
+```
+
+*High-level production commerce design. It omits private operational configuration and is separate from the experimental multi-agent orchestration system.*
+
+Implemented commercial capabilities include:
+
+- Bilingual product listings, checkout and consumer information.
+- Real Stripe Checkout with server-side price, discount and VAT verification.
+- Signed webhook handling, duplicate-event protection, persistent order records and unique eight-digit order numbers.
+- Separate EU staging and production databases; private, versioned application delivery files.
+- One localized purchase confirmation email with a delivery link, pricing, support contact and a PDF containing the receipt, VAT breakdown and accepted terms.
+- Protected ZIP and installable PWA delivery, time-limited single-use delivery links and short-lived delivery sessions.
+- Purchase recovery without a new charge or order, preserving the original order number.
+- Refund accounting and entitlement revocation for subsequent protected access.
+- Scheduled processing, retry handling, backup/restore, controlled checkout pause and rollback.
+- Local application data and JSON backups; no continuous network connection required for ordinary offline use.
+
+Revoking an entitlement prevents future protected downloads when applicable. It does not erase previously delivered offline application copies or locally stored customer records.
+
+### Verification evidence
+
+| Verification stage | Recorded result |
+|---|---|
+| Initial commerce regressions, December 23 | 46/46 passed |
+| Standard and Pro release preparation | Standard 22/22; Pro inherited 22/22, additional workflows 11/11, reference calculations 8/8 |
+| Website regressions | 10/10 passed |
+| Isolated production infrastructure | 52/52 HTTPS restrictions; 21/21 private Standard file checksums |
+| Production database migrations and restoration | 4/4 migrations at initial deployment; backup and restore passed |
+| Sandbox rehearsal | Genuine provider-side EUR 12.90 and EUR 1.00 Sandbox transactions, signed events, five email deliveries, recovery, full and partial refunds |
+| Commerce suite at rehearsal | 65/65 passed |
+| Confirmation email and PDF revision | 63/63 commerce regressions; concurrent order numbering and PDF checks passed |
+| Production confirmation update | 22/22 security checks; 15/15 targeted regressions |
+| Revised private discount checkout | 5/5 targeted tests, including concurrent redemption attempts and VAT calculations |
+| Production retail and discounted purchase buttons | Verified in Chrome, both languages, without consuming a redemption |
+| First real Stripe payment | EUR 1.00 confirmed in Live mode |
+
+These are recorded results from different versions and verification scopes. Automated provider simulations, genuine Sandbox transactions, actual email-provider tests and live payment evidence are distinct forms of validation; the numbers should not be added together as a single test suite.
+
+The owner also performed physical mobile acceptance and desktop testing. Specific coverage across current iOS versions and browsers is not fully documented here; comprehensive device compatibility is not claimed.
+
+### First genuine commercial payment
+
+On December 29, 2026, the first EUR 1.00 discounted pilot purchase was confirmed in Stripe Live. This was an actual paid transaction rather than a Sandbox simulation.
+
+The confirmed milestone is payment acceptance. Customer-side receipt delivery, successful application installation and the first bank payout remain to be confirmed. The pilot purchase is not evidence of full-price demand, recurring revenue or profitability.
+
+The commercial hosting and email configuration was verified within the existing free infrastructure allowances at launch. Payment processing fees, registration, domain and development costs are separate from infrastructure hosting. Future operating costs depend on usage and provider terms.
+
+## Commercial Product Portfolio
+
+### Vehicle Maintenance Log Standard – released
+
+The first paid application is an offline-capable, bilingual vehicle maintenance log distributed through the Routapaja Store.
+
+The commercial listing is Standard 1.0; the verified application release package is version 1.0.1. It includes a dedicated silver application icon, installable PWA assets, local data persistence, JSON backup and restore, and PDF reporting. The product is sold as a one-time purchase, not a subscription.
+
+- [English product page](https://routapaja.com/products/vehicle-maintenance-log-standard/)
+- [Finnish product page](https://routapaja.com/fi/products/vehicle-maintenance-log-standard/)
+
+### Vehicle Maintenance Log Pro – pre-release
+
+Pro extends Standard for broader vehicle, equipment and fleet maintenance workflows, including operating-hour tracking, recurring service schedules, reusable maintenance templates, parts and supplies, fuel calculations, fleet filtering, PDF reports and CSV exports. Standard backup migration and restoration are supported and tested.
+
+Owner testing of the protected Pro candidate identified a recurring maintenance validation defect and excessive report length. RC3 corrected the initial target handling for time, distance and operating-hour intervals, with editable suggestions and more specific validation messages. RC4 then compacted the fuel report without dropping records.
+
+| Pro verification | Result |
+|---|---|
+| RC3 recurring interval / target combinations | All seven combinations with AND and OR passed |
+| RC3 template creation and reuse | 14 combinations per language passed |
+| RC4 extracted package integrity | 22/22 files matched |
+| RC4 regression groups | 22 passed |
+| RC4 additional workflows | 11 passed |
+| RC4 reference calculations | 8 passed |
+| RC4 responsive layout checks | 154 passed |
+| PDF pages, 500 fuel entries (Finnish) | 28 → 13 |
+| PDF pages, 500 fuel entries (English) | 28 → 13 |
+| Report reduction | 53.6%; all 500 records preserved; body text 9.5 pt |
+
+RC4 is a verified local release candidate, not a commercial release. Protected staging last served RC3. The next steps are targeted hosted verification, relevant device acceptance, final commercial configuration and a genuine Standard-to-Pro upgrade test with correct credit for the prior payment.
+
+### Owner access and reusable product delivery
+
+A private, authenticated owner application library and owner-specific licences are the next planned improvements. The goal is to make the owner's own products accessible and installable on mobile devices without simulating customer purchases, while keeping owner access separate from paid customer entitlements and accounting.
+
+Future products are intended to reuse the existing checkout, webhook, receipt and delivery architecture rather than recreate the complete launch process. The owner library and automatic entitlement provisioning have not yet been verified as deployed.
+
+## Credential Management and Recovery
+
+A centralized encrypted credential vault was created for the commercial and development environments. It uses AES-256-GCM authenticated encryption and restricted local access permissions.
+
+Recorded recovery verification included restoration outside the original Windows user-profile encryption context through an isolated process, rejection of tampered encrypted data, comparison with an independent encrypted production backup and successful offline-backup restoration. Existing credentials and provider configurations were preserved.
+
+This is a demonstrated improvement in credential organization and recoverability, not a claim of comprehensive security certification. Legacy credential-copy hygiene, reconciliation of remaining staging records and recovery on a separate physical computer remain further work.
+
+No private file paths, access codes, keys, recovery passphrases or detailed credential mappings are published here.
+
+## Automated Research
+
 Controlled commercial research trials successfully
 demonstrated public web data retrieval, persistent source
 storage and transfer of research findings between agents
@@ -1236,9 +1417,10 @@ and inter-agent result transfer.
 Research coverage remains limited. The current system
 cannot independently establish market demand or willingness
 to pay across arbitrary commercial sectors.
-AI-Driven Executive Coordination
-The original conceptual organization consisted of eight
-specialized agent roles and an independent Red Team.
+
+## AI-Driven Executive Coordination
+
+The original conceptual organization consisted of specialized technical, commercial, operational, financial, opportunity, growth and builder roles, together with an independent Red Team.
 
 A dedicated AI-driven CEO coordination role was introduced
 during subsequent infrastructure development to support
@@ -1295,18 +1477,21 @@ project continuation.
 
 Three separate experiments were conducted using the locally
 hosted qwen35-64k model through Ollama.
-Live model experiment metric	Result
-Planning rounds	7
-Proposed actions	11
-Accepted actions	6 (54.5%)
-Unaccepted actions	5
-Independently completed tasks	5
-Automatic task retries	0
-Corrected plans	1
-Automatic artifact corrections	1
-Validated final artifacts	1
-Local model calls	12
-Total execution time	228.7 seconds
+
+| Live model experiment metric | Result |
+|---|---|
+| Planning rounds | 7 |
+| Proposed actions | 11 |
+| Accepted actions | 6 (54.5%) |
+| Unaccepted actions | 5 |
+| Independently completed tasks | 5 |
+| Automatic task retries | 0 |
+| Corrected plans | 1 |
+| Automatic artifact corrections | 1 |
+| Validated final artifacts | 1 |
+| Local model calls | 12 |
+| Total execution time | 228.7 seconds |
+
 The local AI coordinator delegated the creation of a printable
 household food waste tracking worksheet. An intentionally
 introduced heading error was detected during validation.
@@ -1337,18 +1522,23 @@ Artifact usability, print layout and market demand remain
 unverified. Uninterrupted autonomous operation without
 intermediate implementation changes, consistent commercial
 reasoning and long-duration autonomy require further validation.
-Infrastructure Resilience and Backup Development
+
+## Infrastructure Resilience and Backup Development
+
 The original infrastructure design consists of two primary
 computational nodes:
+
 - A low-power coordination and automation node
 - A higher-performance software development and computation node
-  An additional existing desktop computer has been identified
-  as a potential dedicated backup node.
+
+An additional existing desktop computer has been identified
+as a potential dedicated backup node.
 Its initial intended purpose is to improve operational
 resilience through physically separate, versioned backups
 without requiring additional hardware investment.
 
 Potential future responsibilities include:
+
 - Source code and Git repository backups
 - Database backups
 - Agent configuration backups
@@ -1356,18 +1546,20 @@ Potential future responsibilities include:
 - Digital product and prototype preservation
 - Backup restoration and recovery testing
 - Additional computational workloads where economically justified
-  The additional node has not yet been deployed.
+
+The additional node has not yet been deployed.
 Its hardware condition, available storage capacity,
 operating system configuration and network integration
 require verification.
 
-Automated cross-device backup workflows and independent
-recovery testing remain future development objectives.
+Automated cross-device backup workflows for the broader orchestration infrastructure and independent recovery on another physical machine remain future development objectives. Separately, the commercial credential vault and offline backup restoration were verified in December 2026.
 
 The original two-node architecture remains the primary
 operational design. The additional backup node represents
 a potential infrastructure extension using existing hardware.
-Recovery and Operational Boundaries
+
+## Recovery and Operational Boundaries
+
 Source code restoration was previously verified, with all
 24 tests available at that development stage passing in
 the restored environment.
@@ -1386,33 +1578,15 @@ configurations should not be treated as equivalent to
 operating-system-level or virtual-machine-level security
 boundaries.
 
-A supervised internal prototype pilot remains the recommended
-next validation step for the primary orchestration system.
+A supervised internal prototype pilot remains the recommended next validation step for the primary orchestration system. That research system is not yet considered ready for continuous autonomous production operation or an independently executed commercial pilot.
 
-The system is not yet considered ready for a supervised
-commercial pilot or continuous autonomous production operation.
+The primary agent task queue was last independently verified in STOP mode following the Phase 19.2 experiments. Database and STOP-state integrity were verified at that development stage. No money was spent, products published or customers contacted during those experiments.
 
-The production task queue was last independently verified
-in STOP mode following the Phase 19.2 experiments.
+The subsequent standalone Hermes experiments and supervised product launches do not establish additional production orchestration capabilities or changes to the primary task queue.
 
-Its database and STOP marker integrity were verified at
-that development stage. No money was spent, products
-published or customers contacted during those experiments.
+Commercial payment acceptance and public deployment have now been demonstrated through the separate supervised business workflow, including the first live pilot payment on December 29. No revenue has been attributed to the autonomous orchestration experiments themselves.
 
-The subsequent standalone Hermes development experiments
-do not establish additional production orchestration
-capabilities or changes to the production task queue.
-
-No commercial sales or revenue have yet been established
-through the autonomous production system.
-
-The supervised website and application release on December 21,
-2026 was conducted separately from the primary autonomous
-orchestration system. Public product deployment has therefore
-been demonstrated, but autonomous production deployment and
-commercial performance remain unverified.
-
-Last updated: December 23, 2026.
+Uninterrupted autonomous production deployment, reliable commercial reasoning, long-duration operation, independently verified market demand and financial sustainability remain distinct evaluation objectives.
 
 ## Confidentiality & Public Documentation
 
@@ -1424,7 +1598,7 @@ The following materials are intentionally excluded:
 - Proprietary source code
 - Complete agent system instructions
 - Detailed commercial strategies
-- Individual product concepts
+- Unpublished product concepts and proprietary opportunity research
 - Financial thresholds
 - Authentication credentials
 - Internal project data
@@ -1432,8 +1606,7 @@ The following materials are intentionally excluded:
 - Private operational documentation
 - Proprietary implementation mechanisms
 
-Published architecture diagrams represent general
-design principles and intended system behavior.
+Published architecture diagrams represent general design principles, intended research-system behavior or explicitly identified commercial production flows. They are not detailed network or security configuration maps.
 
 The objective of this repository is to demonstrate
 architectural thinking, AI governance, business
@@ -1462,6 +1635,18 @@ commercially sensitive implementation details.
 - Continuous improvement
 - Resource-efficient technology planning
 - Security-conscious system design
+- Founder-led product development and commercial release management
+- Progressive web application design and offline-first data handling
+- Bilingual product delivery and responsive interface validation
+- Serverless application architecture and isolated environments
+- Stripe Checkout and event-driven payment integration
+- Idempotent event processing, entitlement management and payment recovery
+- VAT-aware transaction records and durable customer documentation
+- Transactional email authentication and PDF generation
+- Regression testing, browser automation and release integrity verification
+- Independent acceptance testing of AI-generated software
+- Encrypted credential lifecycle management and backup restoration
+- Evidence-based distinction between prototype, staging, production and commercial validation
 
 ## Related Projects
 
@@ -1470,13 +1655,15 @@ commercially sensitive implementation details.
 
 ---
 
-**Author:** Juuso Kälviä
+**Author / Founder:** Juuso Kälviä
 
-**Project:** Routapaja
+**Business:** Routapaja — registered Finnish sole proprietorship
 
-**Project type:** Independent Research & Development
+**Repository type:** Public architecture, research and commercial implementation case study
 
-**Status:** Active Development
+**Status:** Operating digital business; active product development; experimental autonomous orchestration
 
-**Focus:** Autonomous Systems, Artificial Intelligence, Automation,
-System Architecture & Digital Business Development
+**Focus:** Autonomous Systems, Artificial Intelligence, Automation, System Architecture, Software Engineering & Digital Business Development
+
+**Last updated:** December 29, 2026
+
