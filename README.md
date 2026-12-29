@@ -36,7 +36,7 @@ The first paid product, Vehicle Maintenance Log Standard, is now available comme
 | Vehicle Maintenance Log Standard | Commercially released; application package 1.0.1 |
 | Production commerce | Live checkout, signed webhooks and protected digital delivery deployed |
 | First real payment | EUR 1.00 pilot purchase confirmed in Stripe Live |
-| First customer delivery and installation | Awaiting confirmation |
+| First customer delivery and installation | Initial pilot customer testing underway; no issues reported during the first day; formal acceptance pending |
 | Bank payout | Not yet confirmed |
 | Vehicle Maintenance Log Pro | RC4 verified locally; RC3 in protected staging; not commercially released |
 | Credential recovery | Centralized encrypted vault and recovery tests completed |
@@ -1339,13 +1339,24 @@ These are recorded results from different versions and verification scopes. Auto
 
 The owner also performed physical mobile acceptance and desktop testing. Specific coverage across current iOS versions and browsers is not fully documented here; comprehensive device compatibility is not claimed.
 
-### First genuine commercial payment
+### Initial Commercial Pilot
 
-On December 29, 2026, the first EUR 1.00 discounted pilot purchase was confirmed in Stripe Live. This was an actual paid transaction rather than a Sandbox simulation.
+On December 29, 2026, Routapaja received its first
+real customer payment for Vehicle Maintenance Log
+Standard.
 
-The confirmed milestone is payment acceptance. Customer-side receipt delivery, successful application installation and the first bank payout remain to be confirmed. The pilot purchase is not evidence of full-price demand, recurring revenue or profitability.
+The first pilot customer began testing the
+commercially released application. No technical
+issues or support requests were reported during
+the first day following the purchase.
 
-The commercial hosting and email configuration was verified within the existing free infrastructure allowances at launch. Payment processing fees, registration, domain and development costs are separate from infrastructure hosting. Future operating costs depend on usage and provider terms.
+This marks the transition from controlled internal
+testing to real-world customer usage in a live
+commercial environment.
+
+Formal customer acceptance, long-term reliability,
+broader device compatibility and organic market
+demand remain subject to further validation.
 
 ## Commercial Product Portfolio
 
