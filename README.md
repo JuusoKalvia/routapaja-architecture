@@ -2,15 +2,17 @@
 
 ![Business](https://img.shields.io/badge/Business-Operating-brightgreen)
 ![Commercial checkout](https://img.shields.io/badge/Commercial%20Checkout-Live-brightgreen)
-![Standard](https://img.shields.io/badge/Standard-1.0.1-brightgreen)
-![Pro](https://img.shields.io/badge/Pro-1.0.0--rc.4-orange)
+![Standard](https://img.shields.io/badge/Standard-1.0.2-brightgreen)
+![Pro](https://img.shields.io/badge/Pro-1.0.1%20%7C%20Private%20Pilot-gold)
+![Owner library](https://img.shields.io/badge/Owner%20Library-Operational-blue)
+![Product design](https://img.shields.io/badge/Product%20Design-Standardized-blue)
 ![Architecture](https://img.shields.io/badge/Architecture-Multi--Agent-blue)
 ![Orchestration](https://img.shields.io/badge/Autonomous%20Orchestration-Experimental-orange)
 ![Infrastructure](https://img.shields.io/badge/Infrastructure-Hybrid-blue)
 ![Governance](https://img.shields.io/badge/Governance-Human%20Oversight-green)
 ![Development](https://img.shields.io/badge/Development-AI%20Assisted-purple)
 
-**Last updated: December 29, 2026**
+**Last updated: December 30, 2026**
 
 ## Project Overview
 
@@ -25,24 +27,31 @@ The work now consists of two distinct tracks:
 
 The architecture combines artificial intelligence, traditional software automation, business management, financial governance, risk assessment and hybrid computing infrastructure. Specialized agents cooperate, evaluate opportunities, develop solutions and execute authorized tasks. The human owner retains responsibility for business strategy, spending, publication and significant decisions.
 
-The first paid product, Vehicle Maintenance Log Standard, is now available commercially. A genuine EUR 1.00 discounted pilot payment was confirmed in Stripe Live on December 29, 2026. Customer-side delivery and installation, bank settlement and broader market demand are not yet confirmed.
+Vehicle Maintenance Log Standard is available commercially, and the stable Pro edition is publicly listed with a controlled paid upgrade pilot in production. The first genuine EUR 1.00 discounted Standard purchase was confirmed in Stripe Live on December 29, 2026, followed by successful paid Pro upgrade and customer access. Initial customers have used the software in the live environment.
+
+The first product family now provides a reusable commercial foundation for future applications: checkout, promotion management, VAT records, transactional email and receipts, entitlement management, protected delivery, owner access, shared visual assets and release verification. Bank settlement, formal cross-device acceptance and repeatable market demand remain separate validation objectives.
 
 ## Commercial and Research Snapshot
 
-| Area | Status as of December 29, 2026 |
+| Area | Status as of December 30, 2026 |
 |---|---|
-| Business | Registered Finnish sole proprietorship; VAT registered |
-| Public website | Live, Finnish and English |
-| Vehicle Maintenance Log Standard | Commercially released; application package 1.0.1 |
-| Production commerce | Live checkout, signed webhooks and protected digital delivery deployed |
-| First real payment | EUR 1.00 pilot purchase confirmed in Stripe Live |
-| First customer delivery and installation | Initial pilot customer testing underway; no issues reported during the first day; formal acceptance pending |
-| Bank payout | Not yet confirmed |
-| Vehicle Maintenance Log Pro | RC4 verified locally; RC3 in protected staging; not commercially released |
-| Credential recovery | Centralized encrypted vault and recovery tests completed |
-| Owner licences and private application library | Implemented and tested; local library operational |
+| Business | Operating Finnish sole proprietorship; Trade Register and VAT registrations confirmed |
+| Public website | Live, Finnish and English; public Store with two product editions |
+| Vehicle Maintenance Log Standard | Commercially released; deployed application version 1.0.2; EUR 12.90 retail |
+| Vehicle Maintenance Log Pro | Stable application version 1.0.1 deployed; public product listing at EUR 59.90; private paid upgrades enabled; public retail checkout disabled |
+| Production commerce | Live checkout, verified signed webhooks, VAT records, transactional PDF receipts and protected digital delivery |
+| First real payment | EUR 1.00 discounted Standard purchase confirmed in Stripe Live on December 29 |
+| Paid upgrade | Genuine EUR 1.00 Standard-to-Pro upgrade and Pro access confirmed; original Standard licence retained |
+| Customer usage | Initial paid pilot users have received and used the software; broader formal device acceptance remains open |
+| Bank payout | Not yet independently confirmed |
+| Campaign management | Live Stripe Dashboard promotion-code support; product eligibility, discounts, expiry and redemption limits |
+| Owner licences and private application library | Deployed and operational; owner PC access, mobile installation and offline reopening confirmed |
+| Product family visual system | Approved master artwork and repeatable Free / Standard / Pro icon exports; Standard and Pro assets deployed |
+| Shared update policy | Rolling 24-hour online-launch checks prepared and locally verified; not yet released |
+| Standard 1.1.0 | Local preview with predictive maintenance and calendar integration; recurring-maintenance validation defect still open |
+| Credential recovery | Centralized AES-256-GCM encrypted vault and tested independent offline backup |
 | Autonomous multi-agent system | Experimental; separate from live commercial infrastructure |
-| Market validation | Initial paid pilot only; repeatable demand and profitability not established |
+| Market validation | Real paid pilot transactions; full-price demand, settlement and sustainable profitability not yet established |
 
 ### Public Website and Products
 
@@ -51,9 +60,10 @@ The first paid product, Vehicle Maintenance Log Standard, is now available comme
 | Website | [Routapaja](https://routapaja.com/) | [Routapaja](https://routapaja.com/fi/) |
 | Store | [Store](https://routapaja.com/products/) | [Kauppa](https://routapaja.com/fi/products/) |
 | Vehicle Maintenance Log Standard | [Product page](https://routapaja.com/products/vehicle-maintenance-log-standard/) | [Tuotesivu](https://routapaja.com/fi/products/vehicle-maintenance-log-standard/) |
+| Vehicle Maintenance Log Pro | [Product page](https://routapaja.com/products/vehicle-maintenance-log-pro/) | [Tuotesivu](https://routapaja.com/fi/products/vehicle-maintenance-log-pro/) |
 | Electricity Consumption Calculator | [Free calculator](https://routapaja.com/tools/electricity-consumption-calculator/) | [Maksuton laskuri](https://routapaja.com/fi/tools/electricity-consumption-calculator/) |
 
-Standard is a one-time purchase at EUR 12.90, including Finnish VAT. The initial commercial checkout is intended for eligible Finnish consumers. International expansion remains a future objective.
+Standard is a one-time purchase at EUR 12.90, including Finnish VAT. Pro is listed at EUR 59.90 including VAT, with a restricted paid upgrade pilot currently enabled and general retail launch pending. The initial commercial checkout is intended for eligible Finnish consumers. International expansion remains a future objective.
 
 **Reading guide:** the diagrams below describe the intended autonomous architecture unless explicitly identified as the deployed commercial system. Historical test results refer to their respective development stages; they are not a claim that every subsystem has been tested again on the current release.
 
@@ -68,6 +78,8 @@ Standard is a one-time purchase at EUR 12.90, including Finnish VAT. The initial
 - [Research validation history](#research-validation-history)
 - [Commercial infrastructure](#commercial-infrastructure-and-checkout-validation)
 - [Commercial product portfolio](#commercial-product-portfolio)
+- [Reusable product architecture and design](#reusable-product-architecture-and-design)
+- [Current application update development](#current-application-update-development)
 - [Credential management and recovery](#credential-management-and-recovery)
 - [Automated research and executive coordination](#automated-research)
 - [Competencies demonstrated](#competencies-demonstrated)
@@ -569,7 +581,10 @@ The technology stack is modular, with different tools serving research, developm
 | Version control and release engineering | Git, GitHub, automated builds, versioned ZIP packages and SHA-256 integrity verification | Used in research and commercial releases |
 | Web applications | HTML, CSS, JavaScript, Node.js, progressive web apps, service workers, IndexedDB and JSON backup/restore | Browser-based products and commerce tooling |
 | Production hosting and data | Cloudflare, Workers, D1 and HTTPS | Public website and isolated staging / production commerce environments |
-| Payments and accounting records | Stripe Checkout, signed webhooks, Sandbox and Live environments, VAT and refund records | Deployed commercial infrastructure |
+| Payments and accounting records | Stripe Checkout, signed webhooks, Dashboard coupons and promotion codes, Sandbox and Live environments, VAT and refund records | Deployed commercial infrastructure; paid upgrade credits and separate entitlements |
+| Product access and licensing | Email verification, protected ZIP / PWA delivery, recovery links, owner-specific entitlements | Deployed customer and owner access |
+| Calendar interoperability | Google Calendar and Outlook event drafts, iCalendar (ICS), native sharing where supported | Pro deployed; Standard 1.1.0 local preview; device-specific compatibility varies |
+| Product design and asset engineering | Shared high-resolution master artwork, deterministic image export, PNG, ICO, PWA and maskable icon assets | Free / Standard / Pro visual system; Standard and Pro production assets deployed |
 | Transactional communication | Resend, authenticated sending domain, localized email and generated PDF receipts | Deployed; provider delivery tested |
 | Quality assurance | Python and JavaScript tests, Node.js test runner, Chrome and Playwright, synthetic provider tests, physical owner acceptance | Scope varies by release and subsystem |
 | Security and recovery | AES-256-GCM encrypted credential storage, access controls, integrity checks, offline backup and restoration | Implemented credential consolidation and recovery; ongoing hardening |
@@ -722,7 +737,7 @@ Final strategic decisions, responsibility and project ownership remain under hum
 
 ## Current Development Status
 
-Routapaja has progressed from an independent R&D initiative to an operating digital business. Its supervised commercial workflow now supports public product publication and live purchase processing. The first genuine paid pilot transaction establishes an initial commercial milestone, not proof of sustained market demand.
+Routapaja has progressed from an independent R&D initiative to an operating digital business. Its supervised commercial workflow now supports public product publication and live purchase processing. Real discounted Standard purchases and paid Pro upgrades demonstrate initial customer-facing commerce and cross-product entitlement workflows, not proof of sustained market demand. The first product family has also established reusable design, pricing, delivery and release infrastructure for future software products.
 
 The primary multi-agent orchestration system remains an experimental research environment. Its organizational structure, agent responsibilities, governance principles and infrastructure requirements are defined, and selected technical capabilities have been implemented and validated in controlled trials. Long-duration autonomous production, general-purpose secure execution, reliable commercial reasoning and independently demonstrated profitability remain open objectives.
 
@@ -747,6 +762,10 @@ The completed research items below refer to their documented test scope, not unr
 - [x] Continuous improvement framework
 - [x] Commercial evaluation principles
 - [x] Initial commercial pilot strategy
+- [x] Shared product family and visual identity principles
+- [x] Reusable commercial product release and entitlement architecture
+- [x] Offline-first product design and user-controlled data portability
+- [x] Product update policy based on online launch checks, explicit approval and backup protection (design and local implementation)
 
 ### Implemented and Validated – Primary Research Infrastructure
 
@@ -879,16 +898,43 @@ integrated into the primary orchestration infrastructure.
 - [x] Commercial Store and Standard product page published
 - [x] Standard 1.0.1 commercial release and live payment activation
 - [x] First genuine EUR 1.00 discounted pilot payment in Stripe Live
+- [x] Initial customer delivery and real-world usage reported
 - [x] Encrypted credential consolidation and verified restoration
-- [x] Pro RC4 local release candidate verification
-- [ ] Confirm first live customer's receipt, protected download and installation
-- [ ] Confirm first payment reconciliation and bank payout
-- [ ] Release Pro after targeted hosted and physical acceptance, including the upgrade workflow
-- [ ] Implement owner licences and a private mobile-friendly application library
-- [ ] Continue commercial monitoring and validate repeatable demand
-- [ ] Simplify future campaign management using provider-managed discounts
-- [ ] Continue physical-device and cross-browser acceptance evidence
+- [x] Pro RC3–RC7 iterative release candidate verification
+- [x] Stable Pro release, protected production delivery and paid private upgrade activation
+- [x] Successful genuine paid Standard-to-Pro upgrade with prior-payment credit
+- [x] Independent Standard and Pro entitlements retained after upgrading
+- [x] Public bilingual Pro product listing and gold product identity
+- [x] Permanent owner licences and private mobile-friendly owner application library deployed
+- [x] Owner PC access, mobile installation and offline reopening verified
+- [x] Provider-managed Stripe Dashboard promotion codes and campaign validation
+- [x] Compact bilingual checkout, recovery and upgrade interfaces deployed
+- [x] Simplified dedicated email-verification upgrade route deployed
+- [x] Deterministic Free / Standard / Pro artwork and icon export system
+- [x] Standard 1.0.2 and Pro 1.0.1 compatibility patches deployed; existing data preserved
+- [x] Pro predictive maintenance and calendar export; owner Google Calendar and Outlook acceptance
+- [x] Shared 24-hour update discovery policy locally implemented and tested
+- [x] Standard 1.1.0 calendar and predictive-maintenance features implemented in local preview
+- [ ] Complete targeted recurring-maintenance validation fix in Standard 1.1.0
+- [ ] Package and deploy the verified update-policy and Standard calendar releases after acceptance
+- [ ] Confirm live email delivery and credited checkout through the simplified upgrade route
+- [ ] Open general Pro retail checkout after final authorization
+- [ ] Clearly communicate retained Standard access and the upgrade credit on public product and upgrade pages
+- [ ] Confirm transaction reconciliation and first bank payout
+- [ ] Continue commercial monitoring and validate repeatable full-price demand
+- [ ] Continue physical-device and cross-browser acceptance, including Apple Calendar and native sharing
 - [ ] Complete remaining credential hygiene and separate-machine recovery validation
+
+### Near-Term Commercial Development
+
+The priority is to complete the remaining release gates, then expand the catalogue using the existing commercial foundation rather than rebuild infrastructure for each product.
+
+- [ ] Complete the targeted application fixes and final Pro retail launch
+- [ ] Refresh public website messaging to reflect the operating product business
+- [ ] Develop and publish additional commercial applications and selected free browser tools
+- [ ] Consolidate the Store and Free Tools entry points as the catalogue grows
+- [ ] Extend the reusable product framework, including complimentary individual product licences when required
+- [ ] Evaluate wider distribution and customer acquisition based on actual demand
 
 ### Ongoing Research and Development
 
@@ -1278,7 +1324,7 @@ Subsequent testing verified actual Stripe Sandbox purchases, transactional email
 
 The commercial infrastructure was then deployed in stages, with checkout locked during configuration and verification. The public bilingual Store was published, the dedicated commerce domain and transactional sender were configured, and the production environment was isolated from Sandbox and staging.
 
-The final production checkout was opened on December 29 following owner approval. Standard is available for EUR 12.90 including 25.5% Finnish VAT. A limited discounted pilot is being used to verify real customer-facing operation alongside general retail availability.
+The production checkout was opened on December 29 following owner approval. Standard is available for EUR 12.90 including 25.5% Finnish VAT. A limited discounted pilot has verified initial real customer-facing operation alongside general retail availability. Pro was subsequently deployed for protected delivery and private paid upgrades, with normal retail sales still closed.
 
 ### Deployed commercial architecture
 
@@ -1299,6 +1345,11 @@ flowchart TD
     N[Refund event] --> E
     N --> O[Revoke future protected access]
     P[Isolated staging Worker and D1] --> Q[Stripe Sandbox and controlled test delivery]
+    R[Stripe Dashboard campaigns] --> B
+    S[Verified Standard customer] --> T[One-time upgrade credit]
+    T --> B
+    U[Authenticated owner] --> V[Independent owner entitlement]
+    V --> J
 ```
 
 *High-level production commerce design. It omits private operational configuration and is separate from the experimental multi-agent orchestration system.*
@@ -1315,6 +1366,11 @@ Implemented commercial capabilities include:
 - Refund accounting and entitlement revocation for subsequent protected access.
 - Scheduled processing, retry handling, backup/restore, controlled checkout pause and rollback.
 - Local application data and JSON backups; no continuous network connection required for ordinary offline use.
+- Provider-managed fixed-amount and percentage promotion codes, product eligibility, redemption limits and expiration without routine code changes or redeployment.
+- Standard-to-Pro upgrade credit based on the actual eligible amount paid, with duplicate-credit prevention and independent retained Standard access.
+- Dedicated email-verification upgrade route, separated from ordinary download recovery.
+- Permanent, independently provisioned owner access without creating sales, invoices or accounting entries.
+- Reusable commercial release architecture shared across product editions.
 
 Revoking an entitlement prevents future protected downloads when applicable. It does not erase previously delivered offline application copies or locally stored customer records.
 
@@ -1334,6 +1390,12 @@ Revoking an entitlement prevents future protected downloads when applicable. It 
 | Revised private discount checkout | 5/5 targeted tests, including concurrent redemption attempts and VAT calculations |
 | Production retail and discounted purchase buttons | Verified in Chrome, both languages, without consuming a redemption |
 | First real Stripe payment | EUR 1.00 confirmed in Live mode |
+| Owner application library | 5/5 focused tests; 14/14 unauthorized hosted requests rejected; deployed owner access and all 20 initial PWA files verified |
+| Dashboard campaign management | 19 automated tests; genuine Sandbox fixed and percentage discounts and upgrade credits |
+| Checkout redesign | 15/15 focused tests; all six hosted bilingual acceptance views passed; receipts visually inspected |
+| Simplified upgrade verification | 8/8 focused tests; hosted mobile and desktop Chrome checks and production smoke checks passed |
+| Genuine paid Pro upgrade | EUR 1.00 additional payment and access confirmed by owner; original Standard entitlement retained by design |
+| Standard 1.0.2 / Pro 1.0.1 deployment | 43/43 commercial ZIP entries, 44/44 protected PWA files and 28/28 live bilingual website checks passed |
 
 These are recorded results from different versions and verification scopes. Automated provider simulations, genuine Sandbox transactions, actual email-provider tests and live payment evidence are distinct forms of validation; the numbers should not be added together as a single test suite.
 
@@ -1341,22 +1403,15 @@ The owner also performed physical mobile acceptance and desktop testing. Specifi
 
 ### Initial Commercial Pilot
 
-On December 29, 2026, Routapaja received its first
-real customer payment for Vehicle Maintenance Log
-Standard.
+On December 29, 2026, Routapaja received its first real customer payment for Vehicle Maintenance Log Standard: EUR 1.00 through Stripe Live following a controlled discount.
 
-The first pilot customer began testing the
-commercially released application. No technical
-issues or support requests were reported during
-the first day following the purchase.
+The first pilot customer began using the commercially released application, with no technical issues or support requests reported during the first day. Subsequent owner reports confirmed successful paid Pro upgrade and access; two initial pilot users were reported. Live payment paths observed by the owner included Mastercard with Apple Pay and Visa with Stripe Link. These observations establish initial payment and delivery evidence, not exhaustive provider or device certification.
 
-This marks the transition from controlled internal
-testing to real-world customer usage in a live
-commercial environment.
+In the verified upgrade pricing scenario, the discounted Standard purchase was EUR 1.00, the discounted Pro price was EUR 2.00, and the actual EUR 1.00 paid for Standard was credited against Pro. The remaining upgrade payment was EUR 1.00, for EUR 2.00 total customer expenditure. Both independent product licences remain available after an upgrade, and the same credit cannot be reused.
 
-Formal customer acceptance, long-term reliability,
-broader device compatibility and organic market
-demand remain subject to further validation.
+The first successful paid upgrade used a recovery-based verification flow. Feedback led to a clearer dedicated email-verification route, now deployed. The revised path has passed automated and hosted acceptance tests; confirmation of its live email and credited checkout by an eligible customer remains open.
+
+The initial commercial pilot demonstrates real-world customer use, payment acceptance and delivery. Full-price sales demand, payment reconciliation and bank payout, broader device compatibility and long-term reliability remain subject to further validation.
 
 ## Commercial Product Portfolio
 
@@ -1364,14 +1419,14 @@ demand remain subject to further validation.
 
 The first paid application is an offline-capable, bilingual vehicle maintenance log distributed through the Routapaja Store.
 
-The commercial listing is Standard 1.0; the verified application release package is version 1.0.1. It includes a dedicated silver application icon, installable PWA assets, local data persistence, JSON backup and restore, and PDF reporting. The product is sold as a one-time purchase, not a subscription.
+The commercial listing is Standard 1.0; the deployed application release is version 1.0.2. It includes a metallic silver application icon, installable PWA assets, local data persistence, JSON backup and restore, PDF reporting, a five-vehicle limit and an Other vehicle category. The product is sold as a one-time purchase, not a subscription. Annual mileage estimates and external calendar integration are being prepared for Standard 1.1.0; they are not yet part of the production Standard release.
 
 - [English product page](https://routapaja.com/products/vehicle-maintenance-log-standard/)
 - [Finnish product page](https://routapaja.com/fi/products/vehicle-maintenance-log-standard/)
 
-### Vehicle Maintenance Log Pro – pre-release
+### Vehicle Maintenance Log Pro – stable release, private paid upgrade pilot
 
-Pro extends Standard for broader vehicle, equipment and fleet maintenance workflows, including operating-hour tracking, recurring service schedules, reusable maintenance templates, parts and supplies, fuel calculations, fleet filtering, PDF reports and CSV exports. Standard backup migration and restoration are supported and tested.
+Pro extends Standard for broader vehicle, equipment and fleet maintenance workflows, including operating-hour tracking, recurring service schedules, reusable maintenance templates, parts and supplies, fuel calculations, fleet filtering, PDF reports and CSV exports. It supports unlimited vehicles, Other vehicle and Other machinery or equipment categories. Standard backup migration and restoration are supported and tested. Pro additionally supports annual usage estimates, predictive maintenance dates and calendar integration.
 
 Owner testing of the protected Pro candidate identified a recurring maintenance validation defect and excessive report length. RC3 corrected the initial target handling for time, distance and operating-hour intervals, with editable suggestions and more specific validation messages. RC4 then compacted the fuel report without dropping records.
 
@@ -1388,13 +1443,81 @@ Owner testing of the protected Pro candidate identified a recurring maintenance 
 | PDF pages, 500 fuel entries (English) | 28 → 13 |
 | Report reduction | 53.6%; all 500 records preserved; body text 9.5 pt |
 
-RC4 is a verified local release candidate, not a commercial release. Protected staging last served RC3. The next steps are targeted hosted verification, relevant device acceptance, final commercial configuration and a genuine Standard-to-Pro upgrade test with correct credit for the prior payment.
+RC4 was a verified local release candidate at that development stage. RC5 subsequently added predictive maintenance, annual kilometres / miles / operating-hour estimates, editable predictions, offline calendar export and approval-based PWA updates. RC6 refined operating-hour target suggestions and field-specific validation. RC7 added prefilled Google Calendar and Outlook events and native ICS sharing where supported.
+
+| Later Pro verification | Recorded result |
+|---|---|
+| RC5 focused automated and browser tests | 23/23 passed; 23 ZIP entries matched |
+| RC5 upgrade payment rehearsal | Genuine Stripe Sandbox Standard EUR 1.00 purchase and EUR 1.00 credited Pro upgrade |
+| RC6 focused Chrome tests | 12/12 passed; target suggestions, validation and retained data |
+| RC7 focused calendar, offline and update tests | 9/9 passed; 24 ZIP contents verified |
+| Legacy and recent staging upgrades | RC2 to RC6 and RC6 to RC7 verified in Chrome; existing backup data preserved |
+| Stable Pro 1.0.0 | 8/8 focused tests, 24 ZIP contents and 48 Worker modules verified |
+| Production Pro 1.0.1 | Protected patch deployed with refreshed gold assets, additional categories and preserved existing records |
+
+Owner acceptance confirmed Google Calendar and Outlook event creation, with a Google Calendar notification synchronized to the owner's phone. Apple Calendar import and native mobile sharing remain subject to physical-device verification. Calendar export creates the next applicable event, not an indefinite series of future maintenance events. Provider-specific confirmation and reminder settings remain under user control.
+
+The stable Pro 1.0.0 release was deployed for private paid upgrades and owner access, followed by patch 1.0.1. The public bilingual catalogue lists Pro at EUR 59.90 including VAT; general retail checkout remains disabled. The paid upgrade pilot has demonstrated actual payment and Pro access.
+
+- [English product page](https://routapaja.com/products/vehicle-maintenance-log-pro/)
+- [Finnish product page](https://routapaja.com/fi/products/vehicle-maintenance-log-pro/)
 
 ### Owner access and reusable product delivery
 
-A private, authenticated owner application library and owner-specific licences are the next planned improvements. The goal is to make the owner's own products accessible and installable on mobile devices without simulating customer purchases, while keeping owner access separate from paid customer entitlements and accounting.
+A permanent private owner entitlement and authenticated application library are now implemented and deployed. They are independent of commercial orders, payment records and accounting entries. Owner provisioning is integrated into the future commercial release workflow.
 
-Future products are intended to reuse the existing checkout, webhook, receipt and delivery architecture rather than recreate the complete launch process. The owner library and automatic entitlement provisioning have not yet been verified as deployed.
+Standard and Pro are available through the owner's private application library, with protected ZIP and PWA delivery. The owner confirmed PC access, mobile installation and offline reopening. The Windows application library has also been synchronized with the released product packages. Unauthorized access and reuse of one-time login codes were rejected in production verification.
+
+The entitlement model preserves separate Standard and Pro licences following a customer upgrade. Customers can continue using Standard alongside Pro and recover either entitled application. The original amount paid can be credited against an eligible Pro upgrade only once.
+
+Future products can reuse the existing checkout, webhook, receipt, promotion, entitlement and delivery architecture rather than recreate the complete launch process.
+
+## Reusable Product Architecture and Design
+
+The initial vehicle maintenance product family has established a repeatable visual and technical release model for subsequent products.
+
+### Shared visual identity
+
+| Edition | Approved treatment | Status |
+|---|---|---|
+| Free | Flat white symbols, dark background, blue checkmark, no outer border | Master assets prepared; no Free vehicle application published |
+| Standard | Polished metallic silver, dark blue background, identical blue checkmark | Deployed in Standard 1.0.2 and public product assets |
+| Pro | Polished gold, dark blue background, identical blue checkmark | Deployed in Pro 1.0.1 and public product assets |
+
+A single approved high-resolution gold artwork master is the geometry source for all three variants. Deterministic image processing preserves the composition and blue checkmark while applying edition-specific material and border treatments. Exported assets include PNG icons, favicons, Windows ICO, Apple Touch and PWA / maskable icons.
+
+Two independent export runs produced identical checksums. The recorded visual comparison checked 59,052 checkmark-region pixel values without differences; all 58 collection files and archive entries were verified. Physical launcher icon refresh on already-installed mobile applications remains unverified.
+
+This establishes a reusable product-family design process rather than manually recreating assets for each platform and edition.
+
+### Reusable product infrastructure
+
+The same commercial foundation supports multiple independently licensed products: bilingual product pages, server-side price and promotion validation, signed payment events, receipt generation, recovery, protected application installation, and owner entitlement provisioning.
+
+The offline-first applications retain customer records on the device and provide JSON backup and restoration rather than mandatory cloud synchronization. Package changes are versioned, and existing records are tested against updates. This reduces repeated release engineering and unnecessary service dependencies while preserving a clear separation between local application data and commercial transaction records.
+
+## Current Application Update Development
+
+The following improvements have been prepared locally; they have not been packaged or deployed to production as of December 30, 2026.
+
+### Shared update policy
+
+- Check for newer versions on an online application launch, with a persistent rolling 24-hour cooldown after successful checks.
+- Retry failed checks on a later launch; no scheduled background polling or manual check button.
+- Notify the user only when a newer version is available and require explicit installation approval.
+- Preserve existing records and create a recoverable backup before installation.
+- Expose only current version information through public discovery, so an expired delivery session does not block notification of a Standard update.
+- Keep application packages protected by entitlement verification; renew access when necessary. Ordinary offline use remains available.
+
+Eight focused Chrome scenarios per edition passed, covering cooldown, offline behavior, failed checks, concurrency, user approval and backup protection. Three additional focused test groups verified expired-session discovery, protected downloads and the shared policy in the local Worker environment.
+
+### Standard 1.1.0 local preview
+
+The prepared candidate adds optional annual mileage estimates in kilometres or miles, predictive maintenance dates, editable estimates, Google Calendar and Outlook event drafts, offline ICS export and native sharing where supported. Notifications are configurable from zero to 365 days, with a seven-day default.
+
+Three automated Chrome test groups passed in the documented development run. The owner subsequently confirmed that the calendar workflow and JSON backup restoration work smoothly in the local preview. However, manual acceptance identified a remaining recurring-maintenance validation defect. It must be corrected and retested before release; previous passing automated tests do not establish that the affected user workflow is correct.
+
+Actual Apple Calendar compatibility and physical native-sharing behavior remain unverified. Standard 1.0.2 and Pro 1.0.1 remain the deployed versions.
 
 ## Credential Management and Recovery
 
@@ -1595,7 +1718,7 @@ The primary agent task queue was last independently verified in STOP mode follow
 
 The subsequent standalone Hermes experiments and supervised product launches do not establish additional production orchestration capabilities or changes to the primary task queue.
 
-Commercial payment acceptance and public deployment have now been demonstrated through the separate supervised business workflow, including the first live pilot payment on December 29. No revenue has been attributed to the autonomous orchestration experiments themselves.
+Commercial payment acceptance, protected delivery, owner access and paid product upgrades have now been demonstrated through the separate supervised business workflow, beginning with the first live pilot payment on December 29. No revenue has been attributed to the autonomous orchestration experiments themselves.
 
 Uninterrupted autonomous production deployment, reliable commercial reasoning, long-duration operation, independently verified market demand and financial sustainability remain distinct evaluation objectives.
 
@@ -1657,10 +1780,17 @@ commercially sensitive implementation details.
 - Regression testing, browser automation and release integrity verification
 - Independent acceptance testing of AI-generated software
 - Encrypted credential lifecycle management and backup restoration
+- Provider-managed promotional pricing and server-side eligibility validation
+- Customer upgrade credits, independent product entitlements and protected owner provisioning
+- Privacy-conscious offline-first product lifecycle and data migration
+- Calendar interoperability and predictive maintenance scheduling
+- Deterministic product asset generation and cross-platform application icon standardization
+- Incremental release management, staged rollout and backward-compatible updates
 - Evidence-based distinction between prototype, staging, production and commercial validation
 
 ## Related Projects
 
+- [Personal technical portfolio](https://juusokalvia.github.io/)
 - [AI-Powered Business Intelligence & Research System](https://github.com/JuusoKalvia/ai-business-intelligence)
 - [Automated Business Data Collection & Intelligent Lead Generation](https://github.com/JuusoKalvia/automated-business-data-collection)
 
@@ -1672,9 +1802,9 @@ commercially sensitive implementation details.
 
 **Repository type:** Public architecture, research and commercial implementation case study
 
-**Status:** Operating digital business; active product development; experimental autonomous orchestration
+**Status:** Operating digital business; Standard commercial sales enabled; Pro private paid upgrade pilot; active product development; experimental autonomous orchestration
 
 **Focus:** Autonomous Systems, Artificial Intelligence, Automation, System Architecture, Software Engineering & Digital Business Development
 
-**Last updated:** December 29, 2026
+**Last updated:** December 30, 2026
 
